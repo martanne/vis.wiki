@@ -11,6 +11,6 @@ require('modulename')
 [...]
 ```
 
-With a 'modulename.lua' being in the same directory as the visrc.lua
+With a `modulename.lua` being in the same directory as the visrc.lua
 
 This can also be useful to create and manage [extensions](https://github.com/martanne/vis/wiki/extensions)
