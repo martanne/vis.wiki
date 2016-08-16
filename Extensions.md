@@ -30,3 +30,5 @@ Available extensions
 - More to come soon!
 
 If you have written an extension for vis, you can share it on the list above.
+
+- [swiper](https://raw.githubusercontent.com/sshbio/Config/master/vis/.config/vis/swiper.lua) - jump to a line by selecting it with vis-menu.
