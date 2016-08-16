@@ -7,6 +7,18 @@ With recent versions of lua, the function `require('modulename')` can load `modu
 
 Then, to write an extension, nothing is required, just write the code on a single lua file.
 
+An extension *may* provide a function to trigger it.  This function can be bound to a key in the user configuration file, in the `vis.events.win_open` function.
+
+```lua
+vis.events.win_open = function (win)
+    ...
+
+    -- Plugins
+    vis:map(vis.MODE_NORMAL, 'g/', module_function)
+end
+```
+
+
 Installing an extension
 -----------------------
 
