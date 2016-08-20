@@ -1,6 +1,6 @@
 Inside of the `vis.events.win_open` function:
 
-```
+``` lua
 	-- Autopairs - complete (, {, [, ', " with matching ), }, ], ', "
 	vis:command('map! insert "("   "<C-v>u0028)<Left>"')
 	vis:command('map! insert "["   "<C-v>u005b]<Left>"')
