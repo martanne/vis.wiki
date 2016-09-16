@@ -35,6 +35,29 @@ It is better to have `require('vis')` before the other require as it ensure that
 Available extensions
 --------------------
 
-- [swiper](https://raw.githubusercontent.com/sshbio/Config/master/vis/.config/vis/swiper.lua) - jump to a line by selecting it with vis-menu.
+### Swiper
 
+Jump to a line by selecting it with vis-menu.
+
+```lua
+#!/usr/bin/env lua
+
+require 'vis'
+
+function swiper ()
+	local p = io.popen([[
+stty="$(stty -g)"
+stty sane
+expand "]] .. vis.win.file.name or '' .. [[" | while read -r line
+do
+	nl="$((nl + 1))"
+	printf '%6s %s \n' "$nl" "$line"
+done | vis-menu -l 10 | sed -r 's/ *([0-9]*).*/\1/'
+stty "$stty"
+		]], 'r')
+
+	vis:feedkeys(p:read('*a') .. 'gg<C-l>')
+	p:close()
+end
+```
 If you have written an extension for vis, you can share it on the list above.
