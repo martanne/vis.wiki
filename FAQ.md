@@ -103,18 +103,18 @@ and avoid unnecessary context switches to the mouse.
 
 ## What are the system requirements?
 
-In order to build vis you will need a
-[C99](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)
-compiler, a [POSIX.1-2008](http://pubs.opengroup.org/onlinepubs/9699919799/)
-compatible environment as well as:
+Check the [build instructions](https://github.com/martanne/vis#getting-started--build-instructions)
+in the main README.
 
- * [libcurses](http://www.gnu.org/software/ncurses/), preferably in the
-   wide-character version
- * [libtermkey](http://www.leonerd.org.uk/code/libtermkey/)
- * [Lua](http://www.lua.org/) >= 5.2 (optional)
- * [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) >= 0.12
-   (optional runtime dependency required for syntax highlighting)
- * [TRE](http://laurikari.net/tre/) (optional for more memory efficient regex search)
+## It doesn't compile after updating from latest git?
+
+This is most likely due to a stale `config.h` file. If you have no local
+modifications you can simply remove it and restart the build which will
+regenerate it based on `config.def.h`:
+
+    rm config.h && make
+
+Otherwise you will have to manually merge the two C header files.
 
 ## Why did you write it in C?
 
@@ -191,6 +191,23 @@ strace(1) to log any `open(2)` syscalls:
 A [default visrc.lua](https://github.com/martanne/vis/blob/master/lua/visrc.lua)
 can be found in the repository. For more advanced customizations one should
 consult the [Lua API documentation](http://martanne.github.io/vis/doc/).
+
+## How can I configure custom key bindings?
+
+Try the  [`:map` command](https://martanne.github.com/vis/man/vis.1.html#Runtime_key_mappings).
+Beaware that all mappings are always evaluated recursively. Hence, the
+right hand side must not contain the left hand side (neither directly nor
+indirectly). As an example the following attempt to auto close braces
+will not work:
+
+    :map! insert ( ()
+
+instead use
+
+    :map! insert ( <C-v>u0028)<Left>
+
+See `:help` for a list of usable symbolic keys as well as editor pseudo keys.
+You might also be interested in general [keyboard layout specific mappings](https://martanne.github.com/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
 
 ## Syntax highlighting does not work, how can I fix it?
 
