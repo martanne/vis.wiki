@@ -1,4 +1,4 @@
-## IRQ Channel
+## IRC Channel
 
 Feel free to join `#vis-editor` on freenode to discuss development related issues.
 
@@ -33,6 +33,19 @@ Testing infrastructure for the [low level core data structures]
 (https://github.com/martanne/vis-test/tree/master/vis) and the [Lua API]
 (https://github.com/martanne/vis-test/tree/master/lua) is in place, but
 lacks proper test cases.
+
+## Manual Pages
+
+We ship a set of manual pages stored the `man/` sub folder. They are written in
+[`mdoc(7)`](http://mdocml.bsd.lv/man/mdoc.7.html) format. If you have
+[`mandoc(1)`](http://mdocml.bsd.lv/) installed you can invoke `make man` which
+will check them for errors and generate HTML output.
+
+## Lua API Documentation
+
+When modifying the exposed Lua API you should update the corresponding
+Lua documentation written in [LDoc](https://stevedonovan.github.io/ldoc/)
+format. `make luadoc` will produce HTML output.
 
 ## Source Tree Layout
 
