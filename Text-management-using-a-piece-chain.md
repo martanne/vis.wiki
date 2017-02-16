@@ -1,6 +1,3 @@
-Text management using a piece table/chain
-=========================================
-
 The core of this editor is a persistent data structure called a piece
 table which supports all modifications in `O(m)`, where `m` is the number
 of non-consecutive editing operations. This bound could be further
