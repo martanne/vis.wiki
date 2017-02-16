@@ -1,3 +1,9 @@
-This is an user-contributed wiki to share tips about vis configuration.
+Welcome to the vis wiki!
 
-It is not official yet, as it have been created by an user.
+Feel free to share your wisdom.
+
+* [[FAQ]]
+* [[Distribution Packages|Distribution-Packages]]
+* [[Developer Overview|Developer-Overview]]
+
+Join the IRC channel `#vis-editor` on freenode for specific questions.
