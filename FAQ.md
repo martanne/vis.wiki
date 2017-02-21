@@ -16,9 +16,9 @@ with new ideas.
 We decided this was beyond fixing and instead started from scratch:
 
  * incorporating the good ideas (e.g. modal editing, basic grammar:
-   motions + text objects)
+   operators, motions + text objects)
 
- * combining them with multiple cursors/selection and a structural regular
+ * combining them with multiple cursors/selections and a structural regular
    expression based command language
 
  * dropping the bad ones (e.g. custom regex syntax, vim script) and
@@ -41,6 +41,22 @@ While it is true that these features work for some cases (and are also supported
 up to an extent by vis), they are often inconvenient because they lack interactivity.
 More advanced operations like alignment (`<S-Tab>`) or rotations (`+`,`-`)
 where multiple selections depend on each other are simply not possible.
+
+## Something does not work as in vi(m)!?
+
+For some things that is to be [expected](https://github.com/martanne/vis#non-goals),
+for others it might be an oversight or simply a bug. In general the intention is *not*
+to be bug for bug compatible with vi(m), instead we aim to provide more powerful editing
+features based on an elegant design and clean implementation.
+
+## Doesn't this mean you have no plugin ecosystem?
+
+Yes that is true. In general we are proponents of a [workflow involving
+many editor agnostic tools](https://sanctum.geek.nz/arabesque/series/unix-as-ide/)
+rather than one all encompassing monolith.
+
+Furthermore, having no legacy baggage gives us the opportunity to revisit
+how a plugin interface for a modal editor should look like.
 
 ## Why not use Neovim?
 
@@ -100,6 +116,18 @@ mouse but is cumbersome on small form factor touchpads (e.g. netbooks).
 
 We cater to a keyboard driven workflow where the fingers best stay on the home row
 and avoid unnecessary context switches to the mouse.
+
+## Isn't this a case of NIH (Not invented here)?
+
+No. We reuse existing work where appropriate. Consider syntax highlighting, instead
+of designing our own custom solution we build on the work of the
+[Scintillua](https://foicica.com/scintillua/) project.
+
+As a result of our modular design we also try to make individual components available
+for others to use where appropriate. Examples include
+[`vis-menu(1)`](http://martanne.github.io/vis/man/vis-menu.1.html),
+[`vis-digraph(1)`](http://martanne.github.io/vis/man/vis-digraph.1.html) and
+[`vis-clipboard(1)`](http://martanne.github.io/vis/man/vis-clipboard.1.html).
 
 ## What are the system requirements?
 
@@ -178,36 +206,44 @@ why one would like to reconsider LuaJIT.
 
 ## How does configuration work?
 
-If your binary has Lua support enabled (check the version output of `vis -v`),
-it will attempt to load a `visrc.lua` file as described in the
-[manual page](http://martanne.github.io/vis/man/vis.1.html#FILES).
+We do not have a custom configuration file syntax, but instead use the regular
+[Lua API](http://martanne.github.io/vis/doc/) for configuration purposes.
+Assuming your binary has been compiled with Lua support enabled (check the
+output of `vis -v`), you have the power of a full fledged programming language
+at your disposal.
+
+Plugins are loaded using `require`. Subscribe to one of the exposed events
+and [execute your commands](http://martanne.github.io/vis/doc/#Vis:command)
+as desired. The [default visrc.lua](https://github.com/martanne/vis/blob/master/lua/visrc.lua)
+should get you started.
 
 If your configuration has no effect check the `:help "Lua paths"` section to
 see the exact paths being used by your binary. Alternatively use a tool like
-strace(1) to log any `open(2)` syscalls:
+`strace(1)` to log all `open(2)` syscalls:
 
     strace -o log -e open vis +q && cat log
-
-A [default visrc.lua](https://github.com/martanne/vis/blob/master/lua/visrc.lua)
-can be found in the repository. For more advanced customizations one should
-consult the [Lua API documentation](http://martanne.github.io/vis/doc/).
 
 ## How can I configure custom key bindings?
 
 Try the  [`:map` command](https://martanne.github.com/vis/man/vis.1.html#Runtime_key_mappings).
-Beaware that all mappings are always evaluated recursively. Hence, the
+Beware that all mappings are always evaluated recursively. Hence, the
 right hand side must not contain the left hand side (neither directly nor
 indirectly). As an example the following attempt to auto close braces
 will not work:
 
-    :map! insert ( ()
+    :map! insert ( ()<Left>
 
 instead use
 
     :map! insert ( <C-v>u0028)<Left>
 
 See `:help` for a list of usable symbolic keys as well as editor pseudo keys.
-You might also be interested in general [keyboard layout specific mappings](https://martanne.github.com/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
+You might also be interested in [keyboard layout specific mappings](https://martanne.github.com/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
+
+## `M-$key` is inserted whenever I press `<Escape>` and `$key` in short succession?
+
+Try lowering the [`:set escdelay`](http://martanne.github.io/vis/man/vis.1.html#SET_OPTIONS)
+option.
 
 ## Syntax highlighting does not work, how can I fix it?
 
@@ -220,16 +256,19 @@ paths ending with `.so` are also listed in the `:help "Lua paths"` section.
 
 ## My terminal colors are messed up, what is going on?
 
-We currently use terminal color palette changes to support 24bit True colors
-if the terminal description indicates support for it. Some terminals (e.g.
-Apple's Terminal.app) incorrectly advertise this "can change color" `ccc` (see
-`terminfo(5)`) capability, even though they are incapable of performing the
-requested change. As a result terminal colors end mixed up.
+We currently use terminal color palette changes to support 24bit True colors,
+if the terminal description indicates support for it. Otherwise we fall back
+to the closest color from the default 256 color cube which means some colors
+will not be displayed properly.
+
+Some terminals (e.g. Apple's Terminal.app) incorrectly advertise this
+"can change color" `ccc` (see`terminfo(5)`) capability, even though they are
+incapable of performing the requested change. As a result terminal colors end mixed up.
 
 You have a couple of options to fix the issue:
 
- 1. Fix your terminal description to match its actual capabilities.
- 2. Use a base color scheme which does not rely on 24 bit colors (e.g. `dark-16`).
+ 1. Use a base color scheme which does not rely on 24 bit colors (e.g. `dark-16`).
+ 2. Fix your terminal description to match its actual capabilities.
  3. Add `:set change-256colors false` to your `visrc.lua` configuration.
     Colors will be approximated and the option is an ugly workaround which
     might be removed in future versions.
