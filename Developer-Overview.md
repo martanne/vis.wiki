@@ -41,11 +41,33 @@ We ship a set of manual pages stored the `man/` sub folder. They are written in
 [`mandoc(1)`](http://mdocml.bsd.lv/) installed you can invoke `make man` which
 will check them for errors and generate HTML output.
 
-## Lua API Documentation
+## Lua
+
+The C core currently requires at least Lua 5.2. However, we might want to support
+LuaJIT at some point. Hence we try to avoid unnecessary use of unsupported language
+constructs in the Lua files shipped by vis.
+
+### Luacheck
+
+You might want to run [luacheck](http://luacheck.readthedocs.io/) on your Lua source
+files as follows:
+
+    $ luacheck *.lua --globals vis
+
+### API Documentation
 
 When modifying the exposed Lua API you should update the corresponding
 Lua documentation written in [LDoc](https://stevedonovan.github.io/ldoc/)
 format. `make luadoc` will produce HTML output.
+
+## Coding Style
+
+We currently do not enforce a strict coding style, use common sense and
+good taste: try to keep the code consistent with what is already there,
+avoid unnecessary white space only changes etc.
+
+Use tabs for indentation, spaces for alignment. Avoid overly long lines
+(except if it significantly improves readability) and deep nesting levels.
 
 ## Source Tree Layout
 
