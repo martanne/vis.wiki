@@ -15,5 +15,6 @@ However, vis is also included in some distributions and package management syste
  * [Debian](https://github.com/paride/vis/releases) ([@paride](https://github.com/paride))
  * [Gentoo](https://gpo.zugaina.org/app-editors/vis) ([@lanodan](https://github.com/lanodan))
  * [openSUSE](https://build.opensuse.org/package/show/home:a_z/vis) ([@abaez](https://github.com/abaez))
+ * [ArchLinux User Repository](https://aur.archlinux.org/packages/vis-git/) (@eworm)
 
 Feel free to update this page with references to other packages.
