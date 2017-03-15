@@ -26,13 +26,14 @@ run the test suite by executing `make test`.
 The test suite is currently located in a [separate repository](https://github.com/martanne/vis-test)
 included as a git submodule.
 
-Testing infrastructure for the [low level core data structures]
-(https://github.com/martanne/vis-test/tree/master/core), [vim compatibility]
-(https://github.com/martanne/vis-test/tree/master/vim), [sam compatibility]
-(https://github.com/martanne/vis-test/tree/master/sam), [vis specific features]
-(https://github.com/martanne/vis-test/tree/master/vis) and the [Lua API]
-(https://github.com/martanne/vis-test/tree/master/lua) is in place, but
-lacks proper test cases.
+Testing infrastructure for the
+[low level core data structures](https://github.com/martanne/vis-test/tree/master/core),
+[vim compatibility](https://github.com/martanne/vis-test/tree/master/vim),
+[sam compatibility](https://github.com/martanne/vis-test/tree/master/sam),
+[vis specific features](https://github.com/martanne/vis-test/tree/master/vis)
+and the [Lua API](https://github.com/martanne/vis-test/tree/master/lua)
+is in place, but [code coverage](https://codecov.io/gh/martanne/vis)
+should be improved further.
 
 ## Manual Pages
 
@@ -49,10 +50,10 @@ constructs in the Lua files shipped by vis.
 
 ### Luacheck
 
-You might want to run [luacheck](http://luacheck.readthedocs.io/) on your Lua source
-files as follows:
+You should run [luacheck](http://luacheck.readthedocs.io/) on your Lua files.
+If they are placed within the vis source tree, the following should work:
 
-    $ luacheck *.lua --globals vis
+    $ make luacheck
 
 ### API Documentation
 
@@ -91,7 +92,9 @@ A quick overview over the code structure to get you started:
  `text-regex-tre.c`  | text regex search functionality, based on libtre
  `text-util.[ch]`    | text related utility functions mostly dealing with file ranges
  `ui.h`              | abstract interface which has to be implemented by ui backends
- `ui-curses.[ch]`    | a terminal / curses based user interface implementation
+ `ui-terminal.[ch]`  | a terminal based user interface managing the 2D-cell grid
+ `ui-terminal-curses.[ch]`  | a curses based terminal output backend
+ `ui-terminal-vt100.[ch]`   | a minimal terminal backend using raw escape sequences
  `view.[ch]`         | ui-independent viewport, shows part of a file, cursor placement, selection handling
  `sam.[ch]`          | structural regular expression based command language
  `vis-cmds.c`        | vi(m) `:`-command implementation, `#included` from sam.c
