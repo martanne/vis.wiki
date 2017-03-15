@@ -32,8 +32,7 @@ Besides all that, it is fun (well most of the time anyway).
 ## Multiple cursors/selections are unnecessary in vi(m)!?
 
 Some [people](http://www.kevinli.co/posts/2017-01-19-multiple-cursors-in-500-bytes-of-vimscript/)
-argue that [vim has no need for multiple cursors/selections]
-(https://medium.com/@schtoeffel/you-don-t-need-more-than-one-cursor-in-vim-2c44117d51db)
+argue that [vim has no need for multiple cursors/selections](https://medium.com/@schtoeffel/you-don-t-need-more-than-one-cursor-in-vim-2c44117d51db)
 because the text objects `gn` and `gN` combined with the repeat command `.`,
 macros and visual block mode are more powerful.
 
@@ -62,8 +61,8 @@ how a plugin interface for a modal editor should look like.
 
 While we applaud them for trying to modernize a horrible codebase,
 their endeavour seems ultimately futile. They have accumulated so much
-technical debt and are still dealing with a [175K LOC monster]
-(https://www.openhub.net/p/neovim/analyses/latest/languages_summary).
+technical debt and are still dealing with a
+[175K LOC monster](https://www.openhub.net/p/neovim/analyses/latest/languages_summary).
 In a way they are caught between two worlds. They chose to remain backward
 compatible with vim and thus actively merge upstream patches. That of
 course not only discourages experimentation with new ideas and breaking
@@ -103,6 +102,8 @@ for the supported syntax).
 
 ## Why not use sam(1) or acme(1)?
 
+We like the power of [modal editing](http://kakoune.org/why-kakoune/why-kakoune.html#_why_a_modal_text_editor).
+
 If the world were a better place we would all be using [Plan 9](http://9p.io/plan9/)
 and 9P, but unfortunately [it is not](https://usesthis.com/interviews/rob.pike/) and we
 are stuck with Unix boxes connected through SSH. In such an environment an editor
@@ -110,12 +111,14 @@ needs to work in the [TTY](http://www.linusakesson.net/programming/tty/) world.
 
 Moreover the hardware has evolved over time. [Acme](http://acme.cat-v.org/),
 [Sam](http://sam.cat-v.org/) (to a lesser extend) and [Oberon](http://www.projectoberon.com/)
-all make extensive use of the mouse for selection and [action purposes]
-(https://en.wikipedia.org/wiki/Mouse_chording). This works best with a 3-button
-mouse but is cumbersome on small form factor touchpads (e.g. netbooks).
-
-We cater to a keyboard driven workflow where the fingers best stay on the home row
-and avoid unnecessary context switches to the mouse.
+all make extensive use of the mouse for selection and
+[action purposes](https://en.wikipedia.org/wiki/Mouse_chording).
+This works best with a 3-button mouse but is cumbersome on small form factor
+touchpads (e.g. netbooks).
+While we recognize that a suitable [mouse is a powerful tool](http://plan9.bell-labs.com/wiki/plan9/Mouse_vs._keyboard/index.html), it doesn't work in all environments
+and a lot of it comes down to personal preference. We cater to a keyboard driven workflow
+where the fingers best stay on the home row and avoid unnecessary context switches
+to the mouse.
 
 ## Isn't this a case of NIH (Not invented here)?
 
@@ -134,7 +137,7 @@ for others to use where appropriate. Examples include
 Check the [build instructions](https://github.com/martanne/vis#getting-started--build-instructions)
 in the main README.
 
-## It doesn't compile after updating from latest git?
+## Vis doesn't compile after updating from latest git!?
 
 This is most likely due to a stale `config.h` file. If you have no local
 modifications you can simply remove it and restart the build which will
@@ -164,8 +167,9 @@ These days the general public seems to think that C applications are automatical
 riddled with memory bugs and security issues. We try to proactively prevent them
 by making extensive use of static analysis ([Coverity Scan](https://scan.coverity.com/projects/3939)),
 runtime instrumentation ([asan, msan, ubsan](https://github.com/google/sanitizers))
-dynamic analysis ([valgrind](http://valgrind.org/)) and runtime interpretation
-([tis-interpreter](http://trust-in-soft.com/tis-interpreter/)). Additionally we
+dynamic analysis ([valgrind](http://valgrind.org/)), runtime interpretation
+([tis-interpreter](http://trust-in-soft.com/tis-interpreter/)) and fuzzing
+([american fuzzy lop](http://lcamtuf.coredump.cx/afl/)). Additionally we
 enable [hardening features](https://wiki.debian.org/Hardening#Environment_variables)
 such as `_FORTIFY_SOURCE`, stack protector, `relro`, PIE and `BIND_NOW` by default.
 
@@ -212,6 +216,9 @@ Assuming your binary has been compiled with Lua support enabled (check the
 output of `vis -v`), you have the power of a full fledged programming language
 at your disposal.
 
+During startup `vis` will attempt to source a `visrc.lua` file from a set
+of [predefined locations](http://martanne.github.io/vis/man/vis.1.html#FILES).
+
 Plugins are loaded using `require`. Subscribe to one of the exposed events
 and [execute your commands](http://martanne.github.io/vis/doc/#Vis:command)
 as desired. The [default visrc.lua](https://github.com/martanne/vis/blob/master/lua/visrc.lua)
@@ -221,7 +228,7 @@ If your configuration has no effect check the `:help "Lua paths"` section to
 see the exact paths being used by your binary. Alternatively use a tool like
 `strace(1)` to log all `open(2)` syscalls:
 
-    strace -o log -e open vis +q && cat log
+    strace -o log -e open vis +q && grep visrc.lua log
 
 ## How can I configure custom key bindings?
 
@@ -253,6 +260,9 @@ statically compiled into the binary (in which case it will be reported as
 `+lpeg` in the above version query) or dynamically loaded at runtime using
 the standard Lua module system (based on `dlopen(3)`). The considered runtime
 paths ending with `.so` are also listed in the `:help "Lua paths"` section.
+
+If you are using the dynamic LPeg module, then make sure it is compiled against
+the same Lua version as vis itself.
 
 ## My terminal colors are messed up, what is going on?
 
@@ -313,3 +323,9 @@ For binary files you can try the motions `go` (move to an absolute byte position
 as well as `gh` and `gl` which move to relative byte offsets in either backward
 or forward direction, respectively. The `%` motion which moves to a percentage
 of the whole file content can be used to get a quick overview of a large file.
+
+## Are Windows style `\r\n` line endings supported?
+
+These are currently handled natively by the editor. Future versions might drop
+support for them and require external conversion using e.g. `dos2unix(1)` /
+`unix2dos(1)`. 
