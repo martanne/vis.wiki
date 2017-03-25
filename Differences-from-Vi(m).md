@@ -3,7 +3,7 @@ Below we list some deliberate differences in behavior compared to vi(m).
 ## Multiple cursors/selections instead of visual block mode
 
 Visual block mode is not implemented, instead vis has builtin support for
-multiple cursors/selections providing a more *iteractive* experience.
+multiple cursors/selections providing a more *interactive* experience.
 
 ## Structural regular expressions instead of Ex mode
 
