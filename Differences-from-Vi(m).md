@@ -1,5 +1,28 @@
 Below we list some deliberate differences in behavior compared to vi(m).
 
+## Multiple cursors/selections instead of visual block mode
+
+Visual block mode is not implemented, instead vis has builtin support for
+multiple cursors/selections providing a more *iteractive* experience.
+
+## Structural regular expressions instead of Ex mode
+
+Ex mode is not supported, instead we use sam's
+[[structural regular expressions|FAQ#what-are-structural-regular-expressions]]
+based command language.
+
+## Lua instead of Vimscript
+
+Instead of the mess that is Vimscript, we use a well designed, lightweight,
+general purpose programming language supporting multiple paradigms and
+featuring an efficient implementation.
+
+## POSIX Extended Regular Expressions instead of a custom, non-standard variation
+
+No more [`{very-,}{no,}magic`](http://vimdoc.sourceforge.net/htmldoc/pattern.html#/magic)
+modes with different semantics and escaping rules. Instead we use the familiar
+and predictable POSIX Extended Regular Expression variant.
+
 ## Newline addressability
 
 In vis newlines are directly addressable irrespective of the current mode
@@ -8,36 +31,15 @@ like any other character of the underlying file.
 `$` moves the cursor over the new line (not the last character of the line).
 As a consequence `x` can be used to join lines.
 
+## Cursor positioning when leaving insert mode
+
 Leaving insert mode does not move the cursor one character back. Repeatedly
 switching in and out of insert mode is idempotent with respect to the cursor
 position.
 
+Operations like `2itext<Escape>` are implemented in terms of `itext<Escape>.`
+
 See also this [related discussion](https://github.com/martanne/vis/pull/54).
-
-## Motions always behave the same way irrespective of context
-
-In vim the range covered by certain motions can vary depending on whether
-they are used in an operator context or not. Advancing to the next word
-using `w` starting from `#`
-
-````
-The brown fox jumps #ver 
-           the lazy dog.
-````
-
-results in:
-
-```
-The brown fox jumps over 
-           #he lazy dog.
-```
-
-but issuing `dw` from the same starting position produces:
-
-```
-The brown fox jumps 
-           the lazy dog.
-```
 
 ## Search direction of `n` and `N`
 
@@ -46,6 +48,11 @@ directions irrespective on how the initial search was performed.
 
 See also [issue #470](https://github.com/martanne/vis/issues/470).
 
-## Ex mode is not supported
+## Modular design
 
-Instead we use sam's structural regular expressions based command language.
+Clipboard integration, digraph support and a menu used for a file selection
+dialog and word completion are all implemented as standalone tools.
+
+A lot of vim's builtin functionality seems [out of scope for an editor](../#non-goals) and
+its [[implementation has accumulated a lot of cruft|FAQ#why-dont-you-just-use-vim]]
+over the years.
