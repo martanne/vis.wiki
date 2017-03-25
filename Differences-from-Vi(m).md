@@ -13,7 +13,7 @@ based command language.
 
 ## Lua instead of Vimscript
 
-Instead of the mess that is Vimscript, we use Lua. A well designed, lightweight,
+Instead of the mess that is Vimscript, we use [Lua](https://www.lua.org). A well designed, lightweight,
 general purpose programming language supporting multiple paradigms and
 featuring an efficient implementation.
 
