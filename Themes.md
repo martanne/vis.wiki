@@ -25,4 +25,5 @@ are supported:
 
 A list of community provided color themes. Feel free to reference your own!
 
+ * [seti](https://github.com/erf/vis-theme-seti/blob/master/seti.lua), [screenshot](https://github.com/erf/vis-theme-seti/blob/master/screenshot.png)
  * [TODO: theme name](link-to-theme), [TODO: screenshot](link-to-screenshot)
