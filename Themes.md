@@ -26,5 +26,5 @@ are supported:
 A list of community provided color themes. Feel free to reference your own!
 
  * [papercolor](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor.lua), [screenshot](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor_vis_vim_side_by_side.png)
- * [seti](https://raw.githubusercontent.com/erf/vis-theme-seti/master/seti.lua), [screenshot](https://raw.githubusercontent.com/erf/vis-theme-seti/master/screenshot.png)
+ * [seti](https://raw.githubusercontent.com/erf/vis-theme-seti/master/seti.lua), [screenshot](https://raw.githubusercontent.com/erf/vis-seti/master/screenshot.png)
  * [TODO: theme name](link-to-theme), [TODO: screenshot](link-to-screenshot)
