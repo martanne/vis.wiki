@@ -1,0 +1,28 @@
+A [Lua based editor extension API](http://martanne.github.io/vis/doc/) is provided 
+for in-process plugin development.
+
+## Installing a Plugin
+
+Plugins are loaded using [`require(name)`](https://www.lua.org/manual/5.3/manual.html#pdf-require)
+from your [`visrc.lua` configuration file](https://github.com/martanne/vis/blob/master/lua/visrc.lua),
+leveraging the standard Lua module system. The used runtime paths can be displayed using
+`:help "Lua paths"`, the lookup order is also [documented in the manual page](http://martanne.github.io/vis/man/vis.1.html#FILES).
+
+```lua
+-- load standard vis runtime files, must be done before anything else
+require('vis')
+-- load plugin called `<name>` (notice the omission of the `.lua` file extension)
+require('<name>')
+
+-- the remainder of your visrc.lua configuration file
+```
+
+### Existing Plugins
+
+A few standard plugins [are included in the main repository](https://github.com/martanne/vis/tree/master/lua/plugins).
+
+Below is a list of externally developed plugins, the quality of which may vary:
+
+ * TODO: short single line description + an external reference
+
+If you have written an extension for vis, you can share it on the list above.
