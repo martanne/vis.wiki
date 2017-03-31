@@ -23,6 +23,6 @@ A few standard plugins [are included in the main repository](https://github.com/
 
 Below is a list of externally developed plugins, the quality of which may vary:
 
- * TODO: short single line description + an external reference
+ * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
 
 If you have written an extension for vis, you can share it on the list above.
