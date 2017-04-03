@@ -247,10 +247,23 @@ instead use
 See `:help` for a list of usable symbolic keys as well as editor pseudo keys.
 You might also be interested in [keyboard layout specific mappings](https://martanne.github.com/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
 
-## `M-$key` is inserted whenever I press `<Escape>` and `$key` in short succession?
+## `<M-${key}>` is inserted whenever I press `<Escape>` and `${key}` in short succession?
 
-Try lowering the [`:set escdelay`](http://martanne.github.io/vis/man/vis.1.html#SET_OPTIONS)
-option.
+This is because [terminal input handling is a mess](http://www.leonerd.org.uk/hacks/fixterms/).
+The representation of both `<M-${key}>` and `<Escape>${key}` are the same, the distinguishing
+property is only the delay between the two key presses. This threshold can be configured using
+the [`:set escdelay`](http://martanne.github.io/vis/man/vis.1.html#SET_OPTIONS) option, which
+has a default value of 50ms and is analogous to vim's
+[`ttimeoutlen`](http://vimdoc.sourceforge.net/htmldoc/options.html#'ttimeoutlen') setting.
+If the keys arrive within that time frame, they are interpreted as the former otherwise
+as the latter variant.
+
+Terminal multiplexers will also affect this delay because they intercept the
+original input and then forward it. In tmux this is can be configured using the
+[`escape-time`](http://man.openbsd.org/OpenBSD-current/man1/tmux.1#escape-time) setting.
+For ncurses applications the [`$ESCDELAY`](http://man7.org/linux/man-pages/man3/ncurses.3x.html#ENVIRONMENT)
+environment variable applies. This is also the case for dvtm. Furthermore, the used delay
+can also be specified using with the `-d` command line argument.
 
 ## Syntax highlighting does not work, how can I fix it?
 
