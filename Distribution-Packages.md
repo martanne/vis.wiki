@@ -13,7 +13,7 @@ However, vis is also included in some distributions and package management syste
 
 ## Third party repositories
 
- * [Debian](https://github.com/paride/vis/releases) ([@paride](https://github.com/paride), vis issue [#381](https://github.com/martanne/vis/issues/381), Debian bug [#838895](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=838895))
+ * [Debian](https://github.com/paride/vis/releases) ([@paride](https://github.com/paride/), vis issue [#381](https://github.com/martanne/vis/issues/381), Debian ITP bug [#838895](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=838895), preliminary [mentors package](https://mentors.debian.net/package/vis))
  * [Gentoo](https://gpo.zugaina.org/app-editors/vis) ([@lanodan](https://github.com/lanodan), vis issue [#441](https://github.com/martanne/vis/issues/441), Gentoo bug [#613820](https://bugs.gentoo.org/show_bug.cgi?id=613820))
  * [openSUSE](https://build.opensuse.org/package/show/home:a_z/vis) ([@abaez](https://github.com/abaez), vis issue [#490](https://github.com/martanne/vis/issues/490))
  * macOS
