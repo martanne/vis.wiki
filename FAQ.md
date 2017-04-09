@@ -339,6 +339,7 @@ of the whole file content can be used to get a quick overview of a large file.
 
 ## Are Windows style `\r\n` line endings supported?
 
-These are currently handled natively by the editor. Future versions might drop
-support for them and require external conversion using e.g. `dos2unix(1)` /
-`unix2dos(1)`. 
+Only `\n` is treated as a line break and <kbd>Enter</kbd> will always insert it. This is in line with
+[POSIX](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206)
+and simplifies the implementation. If this is a problem, use e.g. `dos2unix(1)` / `unix2dos(1)`
+for external conversion.
