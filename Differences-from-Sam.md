@@ -33,12 +33,15 @@ Use `/pattern/ c/replacement/` to substitute the first,
 `/pattern/ // c/replacement` to change the second or 
 `x/pattern/ c/replacement/` to replace all matches.
 
-An explicit count specifier (`s3/pattern/` in sam) indicating that only the n-th
-match should be substituted is currently not supported. A more generalized variant
-of the same concept might be integrated into the `g` and `v` commands.
+## Count specifier for `g` and `v` commands
 
-See also [issue #219](https://github.com/martanne/vis/issues/219#issuecomment-272642844) and
-the [mailing list discussion](http://lists.suckless.org/dev/1702/30993.html).
+Sam's substitute command supports an explicit count specifier: `s3/pattern/replacement/`
+indicates that only the third occurence of pattern should be substituted.
+
+In vis a more generalized variant of the same concept has been integrated
+into the `g` and `v` commands.
+
+The equivalent of the above sam command is `x/pattern/ g3 c/replacement/`.
 
 ## `\1` - `\9` and `&` in text commands
 
