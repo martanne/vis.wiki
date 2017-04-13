@@ -10,10 +10,10 @@ However, vis is also included in some distributions and package management syste
  * [pkgsrc](http://pkgsrc.se/wip/vis-editor) ([@erig0](https://github.com/erig0))
  * [Source Mage GNU/Linux](http://download.sourcemage.org/grimoire/codex/test/editors/vis) ([@vaygr](https://github.com/vaygr))
  * [Void Linux](https://github.com/voidlinux/void-packages/tree/master/srcpkgs/vis) ([@diogoleal](https://github.com/diogoleal), [@pullmoll](https://github.com/pullmoll))
+ * [Debian](https://packages.debian.org/search?keywords=vis&searchon=names&exact=1&suite=all&section=main) ([@paride](https://github.com/paride))
 
 ## Third party repositories
 
- * [Debian](https://github.com/paride/vis/releases) ([@paride](https://github.com/paride/), vis issue [#381](https://github.com/martanne/vis/issues/381), Debian ITP bug [#838895](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=838895), preliminary [mentors package](https://mentors.debian.net/package/vis))
  * [Gentoo](https://gpo.zugaina.org/app-editors/vis) ([@lanodan](https://github.com/lanodan), vis issue [#441](https://github.com/martanne/vis/issues/441), Gentoo bug [#613820](https://bugs.gentoo.org/show_bug.cgi?id=613820))
  * [openSUSE](https://build.opensuse.org/package/show/home:a_z/vis) ([@abaez](https://github.com/abaez), vis issue [#490](https://github.com/martanne/vis/issues/490))
  * macOS
