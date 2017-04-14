@@ -143,7 +143,7 @@ This is most likely due to a stale `config.h` file. If you have no local
 modifications you can simply remove it and restart the build which will
 regenerate it based on `config.def.h`:
 
-    rm config.h && make
+    rm config.h && ./configure && make
 
 Otherwise you will have to manually merge the two C header files.
 
