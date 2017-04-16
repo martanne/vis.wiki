@@ -158,7 +158,7 @@ Furthermore, we consider an editor a core system component. It is probably the
 tool that (system) programmers spend most of their time with. As such it should
 be easy to bootstrap onto new systems and facilitate self-hosted development.
 For this reason heavy dependencies (e.g. C++, boost etc.) should be avoided.
-Using C ensures maximal portability to resource constraint architectures and
+Using C ensures maximal portability to resource-constrained architectures and
 environments. The editor should be usable in scenarios where one would normally
 find [busybox vi](https://busybox.net/) such as in rescue systems, routers,
 phones and embedded devices.
