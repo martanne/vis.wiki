@@ -284,14 +284,27 @@ if the terminal description indicates support for it. Otherwise we fall back
 to the closest color from the default 256 color cube which means some colors
 will not be displayed properly.
 
-Some terminals (e.g. Apple's Terminal.app) incorrectly advertise this
-"can change color" `ccc` (see`terminfo(5)`) capability, even though they are
-incapable of performing the requested change. As a result terminal colors end mixed up.
+For 256-color fallback, we assume that the bottom 240 colors of the
+palette are set up like
+[this](http://www.calmar.ws/vim/256-xterm-24bit-rgb-color-chart.html).
+The fallback color is chosen as the one which has the smallest
+Euclidean distance from the target color, treating `(R, G, B)`
+triples as values in ℝ³. This does not strictly align with human
+perception (see [CIEDE2000](https://en.wikipedia.org/wiki/CIEDE2000)),
+but is close enough.
+
+Some terminals (e.g. Apple's Terminal.app) incorrectly advertise
+the "can change color" `ccc` (see`terminfo(5)`) capability, even
+though they are incapable of performing the requested change. As a
+result terminal colors end mixed up. Since we start replacing just
+after the initial 16 colors, this usually has the symptom of the
+editor appearing in dark blues and greens.
 
 You have a couple of options to fix the issue:
 
  1. Use a base color scheme which does not rely on 24 bit colors (e.g. `dark-16`).
- 2. Fix your terminal description to match its actual capabilities.
+ 2. Fix your terminal description to match its actual capabilities. This is usually
+    accomplished by use of `infocmp(1M)` and `tic(1M)`.
  3. Add `:set change-256colors false` to your `visrc.lua` configuration.
     Colors will be approximated and the option is an ugly workaround which
     might be removed in future versions.
