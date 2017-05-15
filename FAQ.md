@@ -282,7 +282,9 @@ the same Lua version as vis itself.
 We currently use terminal color palette changes to support 24bit True colors,
 if the terminal description indicates support for it. Otherwise we fall back
 to the closest color from the default 256 color cube which means some colors
-will not be displayed properly.
+will not be displayed properly. If even 256 colors are not available, we fall
+back further to 16 colors according to
+[this transition](http://martanne.github.io/vis/misc/terminal-color-degeneration.html).
 
 For 256-color fallback, we assume that the bottom 240 colors of the
 palette are set up like
