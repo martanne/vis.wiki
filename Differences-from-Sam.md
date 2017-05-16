@@ -27,6 +27,25 @@ Commands within groups (braces) do not have to appear on separate lines.
 
 `x/Emacs/ { d i/V/ a/i/ }` works as expected.
 
+## Different regex anchor behavior
+
+In vis `^` and `$` always match the beginning / end of the range they are applied to.
+This differs from sam where they only match the beginning / end of a line.
+Rob Pike writes on this topic in his
+[Structural Regular Expressions paper](http://doc.cat-v.org/bell_labs/structural_regexps/se.pdf):
+
+```
+The program to capitalize ‘i’s should be writable as
+
+    x/[A-Za-z]+/ g/^i$/ c/I/
+
+That is, the definition of ^ and $ should reflect the structure of the input.
+For compatibility and because of some problems in the implementation, however,
+^ and $ in sam always match line boundaries.
+```
+
+The above command works as expected in vis.
+
 ## The substitute command `s` was dropped
 
 Use `/pattern/ c/replacement/` to substitute the first,
