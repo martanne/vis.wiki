@@ -54,6 +54,11 @@ The following key mappings should replicate vi behaviour:
 
 See also [issue #470](https://github.com/martanne/vis/issues/470).
 
+## Searching with `t` and `T`
+
+If cursor is before the character being searched for, in `vis` that character is skipped.
+
+
 ## Modular design
 
 Clipboard integration, digraph support and a menu used for a file selection
@@ -62,3 +67,4 @@ dialog and word completion are all implemented as standalone tools.
 A lot of vim's builtin functionality seems [out of scope for an editor](../#non-goals) and
 its [[implementation has accumulated a lot of cruft|FAQ#why-dont-you-just-use-vim]]
 over the years.
+
