@@ -58,6 +58,10 @@ See also [issue #470](https://github.com/martanne/vis/issues/470).
 
 If cursor is before the character being searched for, in `vis` that character is skipped.
 
+## Behavior of `%`
+
+If cursor is not on a special character ('{', '}', '(', ')', '[', ']' etc), pressing `%` once will attempt to find one forward.  Pressing `%` again will jump to its match if any.  In Vi(m), pressing `%` once will always combine the two actions together. 
+
 
 ## Modular design
 
