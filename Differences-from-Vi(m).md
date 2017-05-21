@@ -46,6 +46,12 @@ See also this [related discussion](https://github.com/martanne/vis/pull/54).
 These motions currently always search in forward (`n`) and backward (`N`)
 directions irrespective on how the initial search was performed.
 
+The following key mappings should replicate vi behaviour:
+```
+ :map! normal n <vis-motion-search-repeat>
+ :map! normal N <vis-motion-search-repeat-reverse>
+```
+
 See also [issue #470](https://github.com/martanne/vis/issues/470).
 
 ## Modular design
