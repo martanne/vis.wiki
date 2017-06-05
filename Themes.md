@@ -13,7 +13,7 @@ are supported:
    Can refer to a fixed set of colors (`black`, `red`, `green`, `yellow`, `blue`, `magenta`,
    `cyan`, `white`), the terminal `default` color or a 24bit color specified in hex
    `#RRGGBB` which depending on terminal capabilities will be approximated by the closest
-   color form the 256 color palette.
+   color from the 256 color palette.
 
  * `reverse`
  * `[not]bold`
