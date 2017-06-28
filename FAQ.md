@@ -357,4 +357,4 @@ of the whole file content can be used to get a quick overview of a large file.
 Only `\n` is treated as a line break and <kbd>Enter</kbd> will always insert it. This is in line with
 [POSIX](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html#tag_03_206)
 and simplifies the implementation. If this is a problem, use e.g. `dos2unix(1)` / `unix2dos(1)`
-for external conversion.
+for external conversion - or simply type `:x/\r\n/c/\n/` in `vis`.
