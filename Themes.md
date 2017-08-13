@@ -103,4 +103,5 @@ A list of community provided color themes. Feel free to reference your own!
  * [base16-unikitty-dark](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-unikitty-dark.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-unikitty-dark.png)
  * [base16-unikitty-light](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-unikitty-light.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-unikitty-light.png)
  * [base16-woodland](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-woodland.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-woodland.png)
+ * [acme](https://raw.githubusercontent.com/timoha/vis-acme/master/acme.lua), [screenshot](https://raw.githubusercontent.com/timoha/vis-acme/master/screenshot.png)
  * [TODO: theme name](link-to-theme), [TODO: screenshot](link-to-screenshot)
