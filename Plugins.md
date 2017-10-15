@@ -24,5 +24,6 @@ A few standard plugins [are included in the main repository](https://github.com/
 Below is a list of externally developed plugins, the quality of which may vary:
 
  * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
+ * [vis-backup](https://github.com/hucal/vis-backup) - make backups of current files before saving
 
 If you have written an extension for vis, you can share it on the list above.
