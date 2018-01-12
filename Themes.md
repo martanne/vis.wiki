@@ -2,6 +2,8 @@ Themes are defined in terms of Lua files, you might want to checkout the
 [included default themes](https://github.com/martanne/vis/tree/master/lua/themes)
 for a set of available styles.
 
+Use the `:set theme <name>` command to change the theme.
+
 # Style Syntax
 
 The used style syntax was inherited from Scintilla, but only the following subset of its
