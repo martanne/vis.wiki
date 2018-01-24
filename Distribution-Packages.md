@@ -12,15 +12,13 @@ However, vis is also included in some distributions and package management syste
  * [Void Linux](https://github.com/voidlinux/void-packages/tree/master/srcpkgs/vis) ([@diogoleal](https://github.com/diogoleal), [@pullmoll](https://github.com/pullmoll))
  * [Debian](https://packages.debian.org/search?keywords=vis&searchon=names&exact=1&suite=all&section=main) ([@paride](https://github.com/paride))
  * [Gentoo](https://packages.gentoo.org/packages/app-editors/vis) ([@lanodan](https://github.com/lanodan))
- * [OpenBSD](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/editors/vis)
+ * [OpenBSD](http://openports.se/editors/vis)
+ * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
 
 ## Third party repositories
 
- * [Gentoo](https://gpo.zugaina.org/app-editors/vis) ([@lanodan](https://github.com/lanodan) (still present until lua-5.2 is stable)
+ * [Gentoo](https://gpo.zugaina.org/app-editors/vis) (still present until lua-5.2 is stable) ([@lanodan](https://github.com/lanodan))
  * [openSUSE](https://build.opensuse.org/package/show/home:a_z/vis) ([@abaez](https://github.com/abaez), vis issue [#490](https://github.com/martanne/vis/issues/490))
- * macOS
-   - MacPorts bug [#53882](https://trac.macports.org/ticket/53882), [@raimondi](https://github.com/raimondi)
-   - Homebrew [unfinished formula](https://github.com/Homebrew/homebrew-core/pull/127)
-
+ * macOS via MacPorts bug [#53882](https://trac.macports.org/ticket/53882), [@raimondi](https://github.com/raimondi)
 
 Feel free to update this page with references to other packages.
