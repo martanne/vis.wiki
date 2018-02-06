@@ -27,5 +27,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-backup](https://github.com/hucal/vis-backup) - make backups of current files before saving
  * [vis-fzf-open](https://github.com/guillaumecherel/vis-fzf-open) - open files with fzf
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
+ * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
 
 If you have written an extension for vis, you can share it on the list above.
