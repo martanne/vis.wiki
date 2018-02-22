@@ -29,5 +29,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
+ * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
 
 If you have written an extension for vis, you can share it on the list above.
