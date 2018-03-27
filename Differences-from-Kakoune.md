@@ -18,3 +18,5 @@ pairwise combine selections from register with existing ones (union, intersect, 
 pairwise combine the current selections to the register (same operations apply) | `<a-Z>{op}` | (save original selections `s`, perform operation with register `"{reg}{op}`, update register `"{reg}s`, restore original selections `S`)
 flip selections cursor and anchor | `<a-;>` | `o`
 select entire buffer | `%` | `:,` or `vae`
+replace range by stdout of command | `\|` | `:<`
+send range to stdin of command | `<a-\>` | `:>`
