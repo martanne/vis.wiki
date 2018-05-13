@@ -36,7 +36,7 @@ the actual file size (assuming the operating system uses demand paging).
 Insert
 ------
 
-Inserting a junk of data amounts to appending the new content to a
+Inserting a chunk of data amounts to appending the new content to a
 modification buffer. Followed by the creation of new pieces. An insertion
 in the middle of an existing piece requires the creation of 3 new pieces.
 Two of them hold references to the text before respectively after the
