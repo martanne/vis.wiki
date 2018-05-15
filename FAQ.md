@@ -110,7 +110,7 @@ are stuck with Unix boxes connected through SSH. In such an environment an edito
 needs to work in the [TTY](http://www.linusakesson.net/programming/tty/) world.
 
 Moreover the hardware has evolved over time. [Acme](http://acme.cat-v.org/),
-[Sam](http://sam.cat-v.org/) (to a lesser extend) and [Oberon](http://www.projectoberon.com/)
+[Sam](http://sam.cat-v.org/) (to a lesser extent) and [Oberon](http://www.projectoberon.com/)
 all make extensive use of the mouse for selection and
 [action purposes](https://en.wikipedia.org/wiki/Mouse_chording).
 This works best with a 3-button mouse but is cumbersome on small form factor
@@ -268,7 +268,7 @@ can also be specified using with the `-d` command line argument.
 ## Syntax highlighting does not work, how can I fix it?
 
 Syntax highlighting needs both Lua support (check `vis -v`) and
-[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/). The later can either be
+[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/). The latter can either be
 statically compiled into the binary (in which case it will be reported as
 `+lpeg` in the above version query) or dynamically loaded at runtime using
 the standard Lua module system (based on `dlopen(3)`). The considered runtime
