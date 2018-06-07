@@ -30,7 +30,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
- * [vis-surround](https://github.com/Two-Finger/vis-surround) - operators for adding/changing/deleting block delimiters
- * [vis-textobject-surround](https://github.com/Two-Finger/vis-textobject-surround) - textobjects for block delimiters
+ * [vis-surround](https://gitlab.com/TwoFinger/vis-surround) - operators for adding/changing/deleting block delimiters
+ * [vis-pairs](https://gitlab.com/TwoFinger/vis-pairs) - textobjects and motions for delimited blocks
 
 If you have written an extension for vis, you can share it on the list above.
