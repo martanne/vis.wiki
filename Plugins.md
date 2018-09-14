@@ -32,5 +32,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-surround](https://gitlab.com/TwoFinger/vis-surround) - operators for adding/changing/deleting block delimiters
  * [vis-pairs](https://gitlab.com/TwoFinger/vis-pairs) - textobjects and motions for delimited blocks
+ * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
 
 If you have written an extension for vis, you can share it on the list above.
