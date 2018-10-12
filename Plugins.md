@@ -33,6 +33,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-surround](https://gitlab.com/TwoFinger/vis-surround) - operators for adding/changing/deleting block delimiters
  * [vis-pairs](https://gitlab.com/TwoFinger/vis-pairs) - textobjects and motions for delimited blocks
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
- * [vis-autocmd](https://github.com/jocap/vis-autocmd) - set options automatically depending on filetype
+ * [vis-filetype-settings](https://github.com/jocap/filetype-settings) - set options automatically depending on filetype
 
 If you have written an extension for vis, you can share it on the list above.
