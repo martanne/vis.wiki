@@ -34,5 +34,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-pairs](https://gitlab.com/TwoFinger/vis-pairs) - textobjects and motions for delimited blocks
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
+ * [vis-fenced-insert](https://gitlab.com/TwoFinger/vis-fenced-insert) - insert mode as that of traditional vi
 
 If you have written an extension for vis, you can share it on the list above.
