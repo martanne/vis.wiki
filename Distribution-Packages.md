@@ -9,7 +9,7 @@ However, vis is also included in some distributions and package management syste
  * [oasis](https://github.com/michaelforney/oasis) ([@michaelforney](https://github.com/michaelforney))
  * [pkgsrc](http://pkgsrc.se/wip/vis-editor) ([@erig0](https://github.com/erig0))
  * [Source Mage GNU/Linux](http://download.sourcemage.org/grimoire/codex/test/editors/vis) ([@vaygr](https://github.com/vaygr))
- * [Void Linux](https://github.com/voidlinux/void-packages/tree/master/srcpkgs/vis) ([@diogoleal](https://github.com/diogoleal), [@pullmoll](https://github.com/pullmoll))
+ * [Void Linux](https://github.com/void-linux/void-packages/tree/master/srcpkgs/vis) ([@diogoleal](https://github.com/diogoleal), [@pullmoll](https://github.com/pullmoll))
  * [Debian](https://packages.debian.org/search?keywords=vis&searchon=names&exact=1&suite=all&section=main) ([@paride](https://github.com/paride))
  * [Gentoo](https://packages.gentoo.org/packages/app-editors/vis) ([@lanodan](https://github.com/lanodan))
  * [OpenBSD](http://openports.se/editors/vis)
