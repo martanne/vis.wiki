@@ -36,5 +36,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
  * [vis-paredit](https://repo.or.cz/vis-paredit.git) - a simple Paredit
+ * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from shell commands
 
 If you have written an extension for vis, you can share it on the list above.
