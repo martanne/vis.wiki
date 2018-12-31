@@ -37,5 +37,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - a simple Paredit
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
+ * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
 
 If you have written an extension for vis, you can share it on the list above.
