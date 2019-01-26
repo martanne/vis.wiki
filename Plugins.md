@@ -39,5 +39,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
+ * [vis-quickfix](https://repo.or.cz/vis-quickfix.git)
 
 If you have written an extension for vis, you can share it on the list above.
