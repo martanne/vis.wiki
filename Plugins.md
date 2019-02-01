@@ -40,5 +40,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git)
+ * [vis-goto-file](https://repo.or.cz/vis-goto-file.git)
 
 If you have written an extension for vis, you can share it on the list above.
