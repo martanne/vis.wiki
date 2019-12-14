@@ -9,6 +9,8 @@ A list of community-provided patches.
         vis:map(vis.modes.NORMAL, 'g/', function() vis:command'set literal off' vis:feedkeys'<vis-search-forward>' end)
     end)
     ```
+* [operator to add cursors on each line of a textobject/motion](https://repo.or.cz/vis/gkirilov.git/patch/patch-lastcol-multisel-operator)  
+    It's mapped to `<C-v>` by default, as, at least in some cases, it resembles visual block mode in vim.
 
 ##  `insertline` cursorline only in insert mode
 
