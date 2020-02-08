@@ -43,6 +43,5 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-goto-file](https://repo.or.cz/vis-goto-file.git) - `gf` and `<C-w>f`, similar to vim's
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
- * [vis-plug](https://github.com/erf/vis-plug) - automatically download and require third party plugins
 
 If you have written an extension for vis, you can share it on the list above.
