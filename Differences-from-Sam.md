@@ -62,6 +62,11 @@ into the `g` and `v` commands.
 
 The equivalent of the above sam command is `x/pattern/ g3 c/replacement/`.
 
+## Count specifier for text commands
+
+The text given for the `a`, `i` and `c` commands can optionally be prefixed
+with a count specifier, indicating how many times it should be inserted.
+
 ## `\1` - `\9` and `&` in text commands
 
 These refer to the corresponding register values capturing the (sub) expression
