@@ -49,6 +49,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
  * [vis-goto-file](https://repo.or.cz/vis-goto-file.git) - `gf` and `<C-w>f`, similar to vim's
+ * [vis-jump](https://gitlab.com/mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
