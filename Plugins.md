@@ -17,14 +17,6 @@ require('<name>')
 -- the remainder of your visrc.lua configuration file
 ```
 
-### Plugin Conventions
-
-Consider keeping your plugin in a git repo with the name `vis-<name>`.
-
-Consider naming your main script `init.lua`, so we are able to `require` the containing directory.
-
-Consider cloning or linking your plugin folder to `.config/vis/plugins`, so from `visrc.lua` you'd call `require 'plugins/my_plugin`.
-
 ### Existing Plugins
 
 A few standard plugins [are included in the main repository](https://github.com/martanne/vis/tree/master/lua/plugins).
