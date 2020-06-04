@@ -47,5 +47,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-plug](https://github.com/erf/vis-plug) - an experimental minimal plugin manager for vis
+ * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
 
 If you have written an extension for vis, you can share it on the list above.
