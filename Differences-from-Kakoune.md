@@ -21,4 +21,4 @@ pairwise combine the current selections to the register (same operations apply) 
 flip selections cursor and anchor | `<a-;>` | `o`
 select entire buffer | `%` | `:,` or `vae`
 replace range by stdout of command | `\|` | `:<`
-send range to stdin of command | `<a-\>` | `:>`
+send range to stdin of command | `<a-\|>` | `:>`
