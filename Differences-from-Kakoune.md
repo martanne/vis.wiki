@@ -12,8 +12,8 @@ keep only the selections that contains a match for this regex | `<a-k>` | `:g/re
 keep the selections not containing a match | `<a-K>` | `:v/regex/`
 save the current selections to the register | `Z` | `s`
 restore the selections from the register | `z` | `S`
-union selections and register | `<a-z>u` | `\|`
-intersect selections and register |`<a-z>i` | `&`
+union selections and register | | `\|`
+intersect selections and register | | `&`
 subtract register from selections | | `\`
 complement selections | | `!`
 pairwise combine selections from register with existing ones (union, intersect, leftmost, rightmost, longest, shortest) | `<a-z>u`, `<a-z>i`, `<a-z><`, `<a-z>>`, `<a-z>+`, `<a-z>-` | `z\|`, `z&`, `z<`, `z>`, `z+`, `z-`
