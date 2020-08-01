@@ -111,3 +111,7 @@ the [mailing list discussion](http://lists.suckless.org/dev/1702/30993.html).
 ## Mouse support
 
 The mouse is currently not used at all.
+
+## External commands
+
+Changes of external commands `<` and `|` are only applied if they exit with success. Append `|| true` to the command to match the sam behavior of using the output irrespective of exit status.
