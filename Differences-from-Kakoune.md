@@ -10,8 +10,8 @@ keep only the nth selection  | `n<space>` | `:g n`
 remove the nth selection | `n<a-space>` | `:v n`
 keep only the selections that contains a match for this regex | `<a-k>` | `:g/regex/`
 keep the selections not containing a match | `<a-K>` | `:v/regex/`
-save the current selections to the register | `Z` | `s`
-restore the selections from the register | `z` | `S`
+save the current selections to the register | `Z` | `m`
+restore the selections from the register | `z` | `M`
 union selections and register | | `\|`
 intersect selections and register | | `&`
 subtract register from selections | | `\`
