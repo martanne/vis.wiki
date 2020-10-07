@@ -23,30 +23,31 @@ A few standard plugins [are included in the main repository](https://github.com/
 
 Below is a list of externally developed plugins, the quality of which may vary:
 
- * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
  * [vis-backup](https://github.com/hucal/vis-backup) - make backups of current files before saving
- * [vis-fzf-open](https://github.com/guillaumecherel/vis-fzf-open) - open files with fzf
- * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
- * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
- * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
- * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
- * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
- * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
- * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
+ * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
+ * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
+ * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
+ * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
- * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
- * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
- * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
+ * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
- * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
+ * [vis-fzf-open](https://github.com/guillaumecherel/vis-fzf-open) - open files with fzf
+ * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
  * [vis-goto-file](https://repo.or.cz/vis-goto-file.git) - `gf` and `<C-w>f`, similar to vim's
  * [vis-jump](https://gitlab.com/mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
- * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
- * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
+ * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
- * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
+ * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
+ * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
+ * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
  * [vis-plug](https://github.com/erf/vis-plug) - an experimental minimal plugin manager for vis
- * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
+ * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
+ * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
+ * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
+ * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
+ * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
+ * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
+
 
 If you have written an extension for vis, you can share it on the list above.
