@@ -26,6 +26,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-backup](https://github.com/hucal/vis-backup) - make backups of current files before saving
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
  * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
+ * [vis-cscope](https://git.sr.ht/~emg/vis-cscope) - cscope support similar to vim's
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
  * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
