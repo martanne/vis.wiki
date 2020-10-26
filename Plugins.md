@@ -42,7 +42,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
- * [vis-plug](https://github.com/erf/vis-plug) - an experimental minimal plugin manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
