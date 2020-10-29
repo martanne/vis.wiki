@@ -40,6 +40,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
  * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
+ * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
