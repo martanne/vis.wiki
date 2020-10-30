@@ -36,6 +36,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-fzf-open](https://github.com/guillaumecherel/vis-fzf-open) - open files with fzf
  * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
  * [vis-goto-file](https://repo.or.cz/vis-goto-file.git) - `gf` and `<C-w>f`, similar to vim's
+ * [vis-highlight](https://github.com/erf/vis-highlight) - highlight text with Lua patterns. e.g. `hi "hello"`
  * [vis-jump](https://gitlab.com/mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
