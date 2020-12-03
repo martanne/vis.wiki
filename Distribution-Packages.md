@@ -16,6 +16,8 @@ However, vis is also included in some distributions and package management syste
  * [OpenBSD](http://openports.se/editors/vis)
  * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
 
+Maybe more at https://repology.org/project/vis/versions
+
 ## Third party repositories
 
  * [Gentoo](https://gpo.zugaina.org/app-editors/vis) (still present until lua-5.2 is stable) ([@lanodan](https://github.com/lanodan))
