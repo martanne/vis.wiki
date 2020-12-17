@@ -51,6 +51,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
+ * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - UltiSnips plugin for Vis. Not fully functional, but usable. Needs .snippet files.
 
 
 If you have written an extension for vis, you can share it on the list above.
