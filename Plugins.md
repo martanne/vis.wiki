@@ -46,6 +46,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
  * [vis-plug](https://github.com/erf/vis-plug) - a minimal plugin manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
+ * [vis-spellcheck](https://github.com/fischerling/vis-spellcheck) - syntax aware spellchecking
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
