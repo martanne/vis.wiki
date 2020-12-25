@@ -48,6 +48,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
  * [vis-spellcheck](https://github.com/fischerling/vis-spellcheck) - syntax aware spellchecking
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
+ * [vis-sneak](https://github.com/erf/vis-sneak) - jump to a location specified by two characters 
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
