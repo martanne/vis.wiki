@@ -12,6 +12,7 @@ However, vis is also included in some distributions and package management syste
  * [Source Mage GNU/Linux](http://download.sourcemage.org/grimoire/codex/test/editors/vis) ([@vaygr](https://github.com/vaygr))
  * [Void Linux](https://github.com/void-linux/void-packages/tree/master/srcpkgs/vis) ([@diogoleal](https://github.com/diogoleal), [@pullmoll](https://github.com/pullmoll))
  * [Debian](https://packages.debian.org/search?keywords=vis&searchon=names&exact=1&suite=all&section=main) ([@paride](https://github.com/paride))
+ * [Fedora](https://src.fedoraproject.org/rpms/vis) ([@sham1](https://github.com/sham1))
  * [Gentoo](https://packages.gentoo.org/packages/app-editors/vis) ([@lanodan](https://github.com/lanodan))
  * [OpenBSD](http://openports.se/editors/vis)
  * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
