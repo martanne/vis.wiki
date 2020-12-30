@@ -20,7 +20,6 @@ Maybe more at https://repology.org/project/vis/versions
 
 ## Third party repositories
 
- * [Gentoo](https://gpo.zugaina.org/app-editors/vis) (still present until lua-5.2 is stable) ([@lanodan](https://github.com/lanodan))
  * macOS via MacPorts bug [#53882](https://trac.macports.org/ticket/53882), [@raimondi](https://github.com/raimondi)
  * [Fedora](https://copr.fedorainfracloud.org/coprs/madchem/vis-editor/)
 
