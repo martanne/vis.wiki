@@ -16,12 +16,8 @@ However, vis is also included in some distributions and package management syste
  * [Gentoo](https://packages.gentoo.org/packages/app-editors/vis) ([@lanodan](https://github.com/lanodan))
  * [OpenBSD](http://openports.se/editors/vis)
  * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
+ * [macOS via MacPorts](https://ports.macports.org/port/vis/) ([@raimondi](https://github.com/raimondi))
 
 Maybe more at https://repology.org/project/vis/versions
-
-## Third party repositories
-
- * macOS via MacPorts bug [#53882](https://trac.macports.org/ticket/53882), [@raimondi](https://github.com/raimondi)
- * [Fedora](https://copr.fedorainfracloud.org/coprs/madchem/vis-editor/)
 
 Feel free to update this page with references to other packages.
