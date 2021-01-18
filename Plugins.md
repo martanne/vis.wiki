@@ -33,7 +33,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
  * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
- * [vis-fzf-open](https://github.com/guillaumecherel/vis-fzf-open) - open files with fzf
+ * [vis-fzf-open](https://git.sr.ht/~mcepl/vis-fzf-open) - open files with fzf
  * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
  * [vis-goto-file](https://repo.or.cz/vis-goto-file.git) - `gf` and `<C-w>f`, similar to vim's
  * [vis-highlight](https://github.com/erf/vis-highlight) - highlight multiple Lua patterns with optional style
