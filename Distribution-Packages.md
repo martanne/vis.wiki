@@ -7,7 +7,7 @@ However, vis is also included in some distributions and package management syste
  * [ArchLinux](http://www.archlinux.org/packages/?q=vis) ([@eworm-de](https://github.com/eworm-de)), [AUR git package](https://aur.archlinux.org/packages/vis-git/) ([@eworm](https://aur.archlinux.org/account/eworm))
  * [NixOS](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/editors/vis/default.nix) ([@vrthra](https://github.com/vrthra), [@ramkromberg](http://github.com/ramkromberg))
  * [oasis](https://github.com/michaelforney/oasis) ([@michaelforney](https://github.com/michaelforney))
- * [openSUSE](https://build.opensuse.org/package/show/editors/vis)
+ * [openSUSE](https://build.opensuse.org/package/show/editors/vis), [git master nightly](https://build.opensuse.org/package/show/home:mcepl:neovim/vis)
  * [pkgsrc](http://pkgsrc.se/wip/vis-editor) ([@erig0](https://github.com/erig0))
  * [Source Mage GNU/Linux](http://download.sourcemage.org/grimoire/codex/test/editors/vis) ([@vaygr](https://github.com/vaygr))
  * [Void Linux](https://github.com/void-linux/void-packages/tree/master/srcpkgs/vis) ([@diogoleal](https://github.com/diogoleal), [@pullmoll](https://github.com/pullmoll))
