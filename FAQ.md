@@ -134,7 +134,7 @@ for others to use where appropriate. Examples include
 
 ## What are the system requirements?
 
-Check the [build instructions](https://github.com/martanne/vis#getting-started--build-instructions)
+Check the [build instructions](https://github.com/martanne/vis#build-instructions)
 in the main README.
 
 ## Vis doesn't compile after updating from latest git!?
