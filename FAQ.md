@@ -232,7 +232,7 @@ see the exact paths being used by your binary. Alternatively use a tool like
 
 ## How can I configure custom key bindings?
 
-Try the  [`:map` command](https://martanne.github.com/vis/man/vis.1.html#Runtime_key_mappings).
+Try the  [`:map` command](https://martanne.github.io/vis/man/vis.1.html#Runtime_key_mappings).
 Beware that all mappings are always evaluated recursively. Hence, the
 right hand side must not contain the left hand side (neither directly nor
 indirectly). As an example the following attempt to auto close braces
@@ -245,7 +245,7 @@ instead use
     :map! insert ( <C-v>u0028)<Left>
 
 See `:help` for a list of usable symbolic keys as well as editor pseudo keys.
-You might also be interested in [keyboard layout specific mappings](https://martanne.github.com/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
+You might also be interested in [keyboard layout specific mappings](https://martanne.github.io/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
 
 ## `<M-${key}>` is inserted whenever I press `<Escape>` and `${key}` in short succession?
 
