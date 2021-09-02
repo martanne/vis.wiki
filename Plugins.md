@@ -54,6 +54,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
+ * [vis-tmux-repl](https://github.com/maciejjan/vis-tmux-repl) - send text from vis to another tmux pane (e.g. a read-eval-print loop)
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
  * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - UltiSnips plugin for Vis. Not fully functional, but usable. Needs .snippet files.
 
