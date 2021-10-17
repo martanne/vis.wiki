@@ -52,7 +52,29 @@ The following key mappings should replicate vi behaviour:
  :map! normal N <vis-motion-search-repeat-reverse>
 ```
 
+You can apply these changes to the config.h file before compilling vis:
+```diff
+        { "M",                  ACTION(CURSOR_WINDOW_LINE_MIDDLE)           },
+-       { "n",                  ACTION(CURSOR_SEARCH_REPEAT_FORWARD)        },
+-       { "N",                  ACTION(CURSOR_SEARCH_REPEAT_BACKWARD)       },
++       { "n",                  ACTION(CURSOR_SEARCH_REPEAT)                },
++       { "N",                  ACTION(CURSOR_SEARCH_REPEAT_REVERSE)        },
+        { "T",                  ACTION(TILL_LINE_LEFT)                      },
+```
+
 See also [issue #470](https://github.com/martanne/vis/issues/470).
+
+## Behavior of `gn` and `gN` in Normal mode
+
+In __vis__ `gn` is an alias to `vgn` and `gN` is an alias to `vgN`.
+
+The following key mappings should replicate __vim__ behaviour:
+```
+ :map! normal gn nvgn
+ :map! normal gN Nvgn
+```
+
+You can also change it in the config.h file before compilling vis.
 
 ## Searching with `t` and `T`
 
@@ -61,7 +83,6 @@ If cursor is before the character being searched for, in `vis` that character is
 ## Behavior of `%`
 
 If cursor is not on a special character ('{', '}', '(', ')', '[', ']' etc), pressing `%` once will attempt to find one forward.  Pressing `%` again will jump to its match if any.  In Vi(m), pressing `%` once will always combine the two actions together. 
-
 
 ## Modular design
 
