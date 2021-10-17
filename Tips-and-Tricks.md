@@ -6,4 +6,41 @@ Using command mode, pipe selected text into [fold](https://unix.stackexchange.co
 
 `:|wrap -w 80`
 
+## Integrate with external window manager
+
+From the README:
+>There exist plans to use a client/server architecture, delegating window
+>management to your windowing system or favorite terminal multiplexer.
+
+See also [issue #130](https://github.com/martanne/vis/issues/130).
+
+That said, there are some workarounds:
+
+```lua
+vis:command_register('xsp', function(argv)
+	local file = vis.win.file
+	local path = argv[1] or file.path
+	if not os.getenv("DISPLAY") then
+		vis:info("Error: $DISPLAY doesn't exist")
+		return
+	end
+	local cmd = string.format('st -e vis "%s" &', path)
+	os.execute(cmd)
+end, "Open file in a new X11 window")
+```
+
+```lua
+vis:command_register('tsp', function(argv)
+	local file = vis.win.file
+	local path = argv[1] or file.path
+	local fifo = os.getenv("DVTM_CMD_FIFO")
+	if not fifo then
+		vis:info("Error: $DVTM_CMD_FIFO doesn't exist")
+		return
+	end
+	local cmd = string.format([[echo 'create "vis %s"' >> %s]],
+		path:gsub(" ", "\\ "), fifo)
+	os.execute(cmd)
+end, "Open file in a new dvtm(1) window")
+```
 
