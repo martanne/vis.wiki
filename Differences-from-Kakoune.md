@@ -1,3 +1,6 @@
+Make sure you are comparing the latest versions of vis and kakoune before
+editing this page.
+
 https://github.com/mawww/kakoune/wiki/Normal-mode-commands
 
 How to | in kakoune | in vis 
@@ -16,7 +19,7 @@ union selections and register | | `\|`
 intersect selections and register | | `&`
 subtract register from selections | | `\`
 complement selections | | `~`
-pairwise combine selections from register with existing ones (union, intersect, leftmost, rightmost, longest, shortest) | `<a-z>u`, `<a-z>i`, `<a-z><`, `<a-z>>`, `<a-z>+`, `<a-z>-` | `z\|`, `z&`, `z<`, `z>`, `z+`, `z-`
+pairwise combine selections from register with existing ones (union, intersect, leftmost, rightmost, longest, shortest) | `<a-z>u`, `<a-z>i`, `<a-z><`, `<a-z>>`, `<a-z>+`, `<a-z>-` |
 pairwise combine the current selections to the register (same operations apply) | `<a-Z>{op}` |
 flip selections cursor and anchor | `<a-;>` | `o`
 select entire buffer | `%` | `:,`
