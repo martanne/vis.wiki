@@ -1,4 +1,6 @@
-## How do I open the current file in a python repl?
+## How do I open the current file in a repl?
+
+Python:
 
 `:!python -i $vis_filepath`
 
