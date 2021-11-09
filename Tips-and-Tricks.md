@@ -1,3 +1,7 @@
+## How can I spellcheck the current file?
+
+`:!aspell -t -c $vis_filepath`
+
 ## How do I open the current file in a repl?
 
 Lua:
