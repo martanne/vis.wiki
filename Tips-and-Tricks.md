@@ -1,3 +1,7 @@
+## How do I open the current file in a python repl?
+
+`:!python -i $vis_filepath`
+
 ## How do I wrap lines to 80 characters wide?
 
 Using command mode, pipe selected text into [fold](https://unix.stackexchange.com/questions/25173/how-can-i-wrap-text-at-a-certain-column-size) or [wrap](https://linux.die.net/man/1/wrap):
