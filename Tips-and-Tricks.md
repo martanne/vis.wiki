@@ -1,5 +1,9 @@
 ## How do I open the current file in a repl?
 
+Lua:
+
+`:!lua -i $vis_filepath`
+
 Python:
 
 `:!python -i $vis_filepath`
