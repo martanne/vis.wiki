@@ -2,15 +2,15 @@
 
 Lua:
 
-`:!lua -i $vis_filepath`
+`:!lua -i $vis_filename`
 
 Python:
 
-`:!python -i $vis_filepath`
+`:!python -i $vis_filename`
 
 Guile Scheme:
 
-`:!guile -l $vis_filepath`
+`:!guile -l $vis_filename`
 
 ## How do I wrap lines to 80 characters wide?
 
