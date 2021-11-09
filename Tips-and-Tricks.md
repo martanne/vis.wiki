@@ -6,7 +6,7 @@ Python:
 
 Guile Scheme:
 
-`!guile -l $vis_filepath`
+`:!guile -l $vis_filepath`
 
 ## How do I wrap lines to 80 characters wide?
 
