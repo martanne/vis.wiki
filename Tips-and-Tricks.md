@@ -12,6 +12,10 @@ Guile Scheme:
 
 `:!guile -l $vis_filename`
 
+Javascript:
+
+`!node -i -e "$(< $vis_filename)"`
+
 ## How do I wrap lines to 80 characters wide?
 
 Using command mode, pipe selected text into [fold](https://unix.stackexchange.com/questions/25173/how-can-i-wrap-text-at-a-certain-column-size) or [wrap](https://linux.die.net/man/1/wrap):
