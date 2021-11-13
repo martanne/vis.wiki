@@ -11,7 +11,7 @@ table.insert(package.loaders or package.searchers, fennel.searcher)
 local config = require("config")
 ```
 
-Create a file called `~/.configure/vis/config.fnl`
+Create an example config called `~/.configure/vis/config.fnl`
 
 ```
 (vis.events.subscribe vis.events.WIN_OPEN
@@ -20,8 +20,7 @@ Create a file called `~/.configure/vis/config.fnl`
                         (vis:command "set autoindent on")
                         (vis:command "set tabwidth 4")
                         (vis:command "set expandtab on")
-                        (vis:command "set ignorecase on")
-                        (vis:command "set theme chalk")))
+                        (vis:command "set ignorecase on")))
 
 (vis:map vis.modes.NORMAL ";;" :<vis-window-next>)
 ```
