@@ -56,7 +56,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-tmux-repl](https://github.com/maciejjan/vis-tmux-repl) - send text from vis to another tmux pane (e.g. a read-eval-print loop)
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
- * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - UltiSnips plugin for Vis. Not fully functional, but usable. Needs .snippet files.
+ * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - snippet plugin. Supports both SnipMate and UltiSnips, however has limited support for latter.
 
 
 If you have written an extension for vis, you can share it on the list above.
