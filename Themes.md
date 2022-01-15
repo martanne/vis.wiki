@@ -31,6 +31,8 @@ A list of community provided color themes. Feel free to reference your own!
  * [citron](https://raw.githubusercontent.com/kiwec/vis-citron/master/citron.lua), [screenshot](https://raw.githubusercontent.com/kiwec/vis-citron/master/screenshot.png)
  * [papercolor](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor.lua), [screenshot](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor_vis_vim_side_by_side.png)
  * [seti](https://raw.githubusercontent.com/erf/vis-seti/master/seti.lua), [screenshot](https://raw.githubusercontent.com/erf/vis-seti/master/screenshot.png)
+ * [minimal-dark](https://raw.githubusercontent.com/erf/vis-minimal-theme/main/minimal-dark.lua), [screenshot](https://user-images.githubusercontent.com/1562523/149605406-8e859f34-9f27-4a7f-a08e-76b64c9a71f4.png)
+ * [minimal-light](https://raw.githubusercontent.com/erf/vis-minimal-theme/main/minimal-light.lua), [screenshot](https://user-images.githubusercontent.com/1562523/149605422-dd55be44-7969-4096-b16e-9d5c53c63872.png)
  * [gruvbox](https://raw.githubusercontent.com/samlwood/vis-gruvbox/master/gruvbox.lua), [screenshot](https://raw.githubusercontent.com/samlwood/vis-gruvbox/master/screenshot.png)
  * [base16-3024](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-3024.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-3024.png)
  * [base16-apathy](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-apathy.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-apathy.png)
