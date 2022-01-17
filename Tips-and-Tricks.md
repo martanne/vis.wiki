@@ -2,6 +2,8 @@
 
 See the [vis cookbook](https://github.com/bakpakin/Fennel/wiki/Cookbook-vis) on the fennel wiki.
 
+See the presentation [Configuring Vis with Fennel](https://conf.fennel-lang.org/2021) from FennelConf 2021.
+
 ## How can I spellcheck the current file?
 
 `:!aspell -t -c $vis_filepath`
