@@ -1,6 +1,6 @@
 ## IRC Channel
 
-Feel free to join `#vis-editor` on freenode to discuss development related issues.
+Feel free to join `#vis-editor` on libera to discuss development related issues.
 
 ## Build System
 
