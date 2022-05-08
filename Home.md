@@ -6,4 +6,4 @@ Feel free to share your wisdom.
 * [[Distribution Packages|Distribution-Packages]]
 * [[Developer Overview|Developer-Overview]]
 
-Join the IRC channel `#vis-editor` on freenode for specific questions.
+Join the IRC channel `#vis-editor` on libera for specific questions.
