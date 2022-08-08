@@ -15,8 +15,11 @@ keep only the selections that contains a match for this regex | `<a-k>` | `:g/re
 keep the selections not containing a match | `<a-K>` | `:v/regex/`
 save the current selections to the register | `Z` | `m`
 restore the selections from the register | `z` | `M`
-flip selections cursor and anchor | `<a-;>` | `o`
 select entire buffer | `%` | `:,`
+flip selections cursor and anchor | `<a-;>` | `o`
+make previous or next selection primary | `(` or `)` | `<c-u>`or`<c-d>`
+align selections | `&` | `<tab>`
+rotate selections left or right | `<a-(>` or `<a-)>` | `-` or `+`
 replace range by stdout of command | `\|` | `:<`
 send range to stdin of command | `<a-\|>` | `:>`
 union selections and register | | `\|`
