@@ -7,7 +7,7 @@ How to | in kakoune | in vis
 -- | -- | -- 
 select regex inside current selection | `s` | `:x/regex/`
 split the current selection according to the regex entered | `S` | `:y/regex/`
-split the current selections on line boundaries | `<a-s>` | `:x ` which is an alias for `:x/.*\n/`
+split the current selections on line boundaries | `<a-s>` | `:x` which is an alias for `:x/.*\n/`
 merge contiguous selections together | `<a-_>` |
 keep only the nth selection  | `n<space>` | `:g n`
 remove the nth selection | `n<a-space>` | `:v n`
@@ -17,7 +17,7 @@ save the current selections to the register | `Z` | `m`
 restore the selections from the register | `z` | `M`
 select entire buffer | `%` | `:,`
 flip selections cursor and anchor | `<a-;>` | `o`
-make previous or next selection primary | `(` or `)` | `<c-u>`or`<c-d>`
+make previous or next selection primary | `(` or `)` | `<c-u>` or `<c-d>`
 align selections | `&` | `<tab>`
 rotate selections left or right | `<a-(>` or `<a-)>` | `-` or `+`
 replace range by stdout of command | `\|` | `:<`
