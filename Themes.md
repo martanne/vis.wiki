@@ -4,6 +4,8 @@ for a set of available styles.
 
 Use the `:set theme <name>` command to change the theme.
 
+You can export vim color themes for use in vis using [export-colorscheme.nvim](https://github.com/jpe90/export-colorscheme.nvim).
+
 # Style Syntax
 
 The used style syntax was inherited from Scintilla, but only the following subset of its
