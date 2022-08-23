@@ -24,6 +24,7 @@ A few standard plugins [are included in the main repository](https://github.com/
 Below is a list of externally developed plugins, the quality of which may vary:
 
  * [vis-backup](https://github.com/hucal/vis-backup) - make backups of current files before saving
+ * [vis-bundle](https://repo.or.cz/vis-bundle.git) - install (and periodically update) vis plugins from Git repos
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
  * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
  * [vis-cscope](https://git.sr.ht/~emg/vis-cscope) - cscope support similar to vim's
