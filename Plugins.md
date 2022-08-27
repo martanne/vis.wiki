@@ -49,6 +49,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
  * [vis-plug](https://github.com/erf/vis-plug) - a minimal plugin (and theme) manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
+ * [vis-shebang](https://github.com/e-zk/vis-shebang) - set syntax based on file [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix))
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-sneak](https://github.com/erf/vis-sneak) - jump to a location specified by two characters 
  * [vis-spellcheck](https://gitlab.com/muhq/vis-spellcheck) - syntax aware spellchecking
