@@ -62,7 +62,7 @@ how a plugin interface for a modal editor should look like.
 While we applaud them for trying to modernize a horrible codebase,
 their endeavour seems ultimately futile. They have accumulated so much
 technical debt and are still dealing with a
-[175K LOC monster](https://www.openhub.net/p/neovim/analyses/latest/languages_summary).
+[247K LOC monster](https://www.openhub.net/p/neovim/analyses/latest/languages_summary).
 In a way they are caught between two worlds. They chose to remain backward
 compatible with vim and thus actively merge upstream patches. That of
 course not only discourages experimentation with new ideas and breaking
