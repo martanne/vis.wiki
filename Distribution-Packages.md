@@ -19,6 +19,4 @@ However, vis is also included in some distributions and package management syste
  * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
  * [macOS via MacPorts](https://ports.macports.org/port/vis/) ([@raimondi](https://github.com/raimondi))
 
-Maybe more at https://repology.org/project/vis/versions
-
 Feel free to update this page with references to other packages.
