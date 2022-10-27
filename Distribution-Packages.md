@@ -18,5 +18,6 @@ However, vis is also included in some distributions and package management syste
  * [OpenBSD](http://openports.se/editors/vis)
  * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
  * [macOS via MacPorts](https://ports.macports.org/port/vis/) ([@raimondi](https://github.com/raimondi))
+ * [Tiny Core Linux](http://tinycorelinux.net/13.x/x86/tcz/vis.tcz.info)
 
 Feel free to update this page with references to other packages.
