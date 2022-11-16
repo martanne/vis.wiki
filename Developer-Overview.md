@@ -120,5 +120,5 @@ A quick overview over the code structure to get you started:
  `vis-open`          | Simple directory browser based on `vis-menu`
  `vis-complete`      | Simple file and word completion wrapper based on `vis-menu`
  `vis-digraph.c`     | Utility to print Unicode characters using mnemonics
- `vis-clipboard`     | Shell script to abstract system clibpoard handling for X, macOS and Cygwin
+ `vis-clipboard`     | Shell script to abstract system clipboard handling for X, macOS and Cygwin
  `vis-single.sh`     | Shell script used to produce a self-extracting executable
