@@ -55,7 +55,7 @@ Use `/pattern/ c/replacement/` to substitute the first,
 ## Count specifier for `g` and `v` commands
 
 Sam's substitute command supports an explicit count specifier: `s3/pattern/replacement/`
-indicates that only the third occurence of pattern should be substituted.
+indicates that only the third occurrence of pattern should be substituted.
 
 In vis a more generalized variant of the same concept has been integrated
 into the `g` and `v` commands.
