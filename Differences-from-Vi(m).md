@@ -52,7 +52,7 @@ The following key mappings should replicate vi behaviour:
  :map! normal N <vis-motion-search-repeat-reverse>
 ```
 
-You can apply these changes to the config.h file before compilling vis:
+You can apply these changes to the config.h file before compiling vis:
 ```diff
         { "M",                  ACTION(CURSOR_WINDOW_LINE_MIDDLE)           },
 -       { "n",                  ACTION(CURSOR_SEARCH_REPEAT_FORWARD)        },
@@ -74,7 +74,7 @@ The following key mappings should replicate __vim__ behaviour:
  :map! normal gN Nvgn
 ```
 
-You can also change it in the config.h file before compilling vis.
+You can also change it in the config.h file before compiling vis.
 
 ## Searching with `t` and `T`
 
