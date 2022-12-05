@@ -17,7 +17,7 @@ require('<name>')
 -- the remainder of your visrc.lua configuration file
 ```
 
-### Existing Plugins
+## Existing Plugins
 
 A few standard plugins [are included in the main repository](https://github.com/martanne/vis/tree/master/lua/plugins).
 
@@ -63,7 +63,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
 
 If you have written an extension for vis, you can share it on the list above.
 
-# vis-plugins
+## vis-plugins
 
 The [https://erf.github.io/vis-plugins](https://erf.github.io/vis-plugins/) is a web page with a more interactive view of vis plugins and themes. 
 
