@@ -116,3 +116,9 @@ A list of community provided color themes. Feel free to reference your own!
  * [base16-unikitty-light](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-unikitty-light.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-unikitty-light.png)
  * [base16-woodland](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-woodland.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-woodland.png)
 * [peaksea](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/peaksea.lua), [screenshot_dark](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-dark.jpg), [screenshot light](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-light.jpg)
+
+# vis-plugins
+
+The [https://erf.github.io/vis-plugins](https://erf.github.io/vis-plugins/) is a web page with a more interactive view of vis plugins and themes. 
+
+You are welcome to contribute with PR's to [vis-plugins](https://github.com/erf/vis-plugins)
