@@ -62,3 +62,9 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-tasks](https://github.com/mpolitzer/vis-tasks) - a simlpe todo list manager
 
 If you have written an extension for vis, you can share it on the list above.
+
+# vis-plugins
+
+The [https://erf.github.io/vis-plugins](https://erf.github.io/vis-plugins/) is a web page with a more interactive view of vis plugins and themes. 
+
+You are welcome to contribute with PR's to [vis-plugins](https://github.com/erf/vis-plugins)
