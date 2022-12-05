@@ -6,7 +6,7 @@ Use the `:set theme <name>` command to change the theme.
 
 You can export vim color themes for use in vis using [export-colorscheme.nvim](https://github.com/jpe90/export-colorscheme.nvim).
 
-# Style Syntax
+## Style Syntax
 
 The used style syntax was inherited from Scintilla, but only the following subset of its
 [attributes (see "Styles and Styling" section)](https://foicica.com/scintillua/api.html#lexer)
@@ -25,7 +25,7 @@ are supported:
  * `[not]underlined`
  * `[not]blink`
 
-# Community Themes
+## Community Themes
 
 A list of community provided color themes. Feel free to reference your own!
 
@@ -117,7 +117,7 @@ A list of community provided color themes. Feel free to reference your own!
  * [base16-woodland](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-woodland.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-woodland.png)
 * [peaksea](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/peaksea.lua), [screenshot_dark](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-dark.jpg), [screenshot light](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-light.jpg)
 
-# vis-plugins
+## vis-plugins
 
 The [https://erf.github.io/vis-plugins](https://erf.github.io/vis-plugins/) is a web page with a more interactive view of vis plugins and themes. 
 
