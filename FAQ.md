@@ -115,7 +115,7 @@ all make extensive use of the mouse for selection and
 [action purposes](https://en.wikipedia.org/wiki/Mouse_chording).
 This works best with a 3-button mouse but is cumbersome on small form factor
 touchpads (e.g. netbooks).
-While we recognize that a suitable [mouse is a powerful tool](http://plan9.bell-labs.com/wiki/plan9/Mouse_vs._keyboard/index.html), it doesn't work in all environments
+While we recognize that a suitable [mouse is a powerful tool](https://9p.io/wiki/plan9/mouse_vs._keyboard/index.html), it doesn't work in all environments
 and a lot of it comes down to personal preference. We cater to a keyboard driven workflow
 where the fingers best stay on the home row and avoid unnecessary context switches
 to the mouse.
