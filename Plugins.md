@@ -57,7 +57,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-tmux-repl](https://github.com/maciejjan/vis-tmux-repl) - send text from vis to another tmux pane (e.g. a read-eval-print loop)
- * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU`
+ * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU` (this is the original abandoned version with squashed commits; better version is on https://git.sr.ht/~mcepl/vis-toggler).
  * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - snippet plugin. Supports both SnipMate and UltiSnips, however has limited support for latter.
  * [vis-tasks](https://github.com/mpolitzer/vis-tasks) - a simple todo list manager
 
