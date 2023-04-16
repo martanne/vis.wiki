@@ -51,7 +51,7 @@ features based on an elegant design and clean implementation.
 ## Doesn't this mean you have no plugin ecosystem?
 
 Yes that is true. In general we are proponents of a [workflow involving
-many editor agnostic tools](https://sanctum.geek.nz/arabesque/series/unix-as-ide/)
+many editor agnostic tools](https://github.com/mrzool/unix-as-ide)
 rather than one all encompassing monolith.
 
 Furthermore, having no legacy baggage gives us the opportunity to revisit
