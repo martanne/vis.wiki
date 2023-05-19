@@ -25,6 +25,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
 
  * [vis-backup](https://github.com/roguh/vis-backup) - make backups of current files before saving
  * [vis-bundle](https://repo.or.cz/vis-bundle.git) - install (and periodically update) vis plugins from Git repos
+ * [vis-bytepos](https://github.com/seifferth/vis-bytepos) - display the cursor's byte offset when pressing `gi`
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
  * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
  * [vis-copypasta](https://github.com/roguh/vis-copypasta) - `C-c` and `C-v` to copy and paste with `Ctrl-C` and `Ctrl-v`
@@ -32,6 +33,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
  * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
+ * [vis-eval](https://github.com/seifferth/eval) - evaluate markdown code blocks without leaving the text editor
  * [vis-exchange](https://repo.or.cz/vis-exchange.git) - operator for swapping a pair of ranges
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
  * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
@@ -58,6 +60,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-spellcheck](https://gitlab.com/muhq/vis-spellcheck) - syntax aware spellchecking
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
+ * [vis-todo](https://github.com/seifferth/vis-todo) - jump to next occurrence of 'TODO' when pressing `gt`
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-tmux-repl](https://github.com/maciejjan/vis-tmux-repl) - send text from vis to another tmux pane (e.g. a read-eval-print loop)
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU` (this is the original abandoned version with squashed commits; better version is on https://git.sr.ht/~mcepl/vis-toggler).
