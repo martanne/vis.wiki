@@ -51,6 +51,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
  * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
+ * [vis-par](https://git.sr.ht/~mcepl/vis-par) ­- Experimental reformatter of paragraphs for vis(1)
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
  * [vis-plug](https://github.com/erf/vis-plug) - a minimal plugin (and theme) manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
@@ -66,6 +67,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-toggler](https://repo.or.cz/vis-toggler.git) - improved `<C-a>`/`<C-x>`, `~`, `g~`, `gu`, and `gU` (this is the original abandoned version with squashed commits; better version is on https://git.sr.ht/~mcepl/vis-toggler).
  * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - snippet plugin. Supports both SnipMate and UltiSnips, however has limited support for latter.
  * [vis-tasks](https://github.com/mpolitzer/vis-tasks) - a simple todo list manager
+ * [vis-yank-highlight](https://git.sr.ht/~mcepl/vis-yank-highlight) - Make the yanked region apparent!
 
 If you have written an extension for vis, you can share it on the list above.
 
