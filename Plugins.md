@@ -23,6 +23,7 @@ A few standard plugins [are included in the main repository](https://github.com/
 
 Below is a list of externally developed plugins, the quality of which may vary:
 
+ * [vis-backspace](https://github.com/milhnl/vis-backspace) - remove backspaces with alignment to tabwidth, like vim's softtabstop
  * [vis-backup](https://github.com/roguh/vis-backup) - make backups of current files before saving
  * [vis-bundle](https://repo.or.cz/vis-bundle.git) - install (and periodically update) vis plugins from Git repos
  * [vis-bytepos](https://github.com/seifferth/vis-bytepos) - display the cursor's byte offset when pressing `gi`
@@ -49,6 +50,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
  * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
+ * [vis-options-backport](https://github.com/milhnl/vis-options-backport) - make vis options available in lua for vis <=0.8
  * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
  * [vis-par](https://git.sr.ht/~mcepl/vis-par) ­- Experimental reformatter of paragraphs for vis(1)
