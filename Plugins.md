@@ -63,6 +63,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-spellcheck](https://gitlab.com/muhq/vis-spellcheck) - syntax aware spellchecking
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
+ * [vis-tables](https://www.thyssentishman.com/git/vis-tables/log.html) - write tables
  * [vis-todo](https://github.com/seifferth/vis-todo) - jump to next occurrence of 'TODO' when pressing `gt`
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-tmux-repl](https://github.com/maciejjan/vis-tmux-repl) - send text from vis to another tmux pane (e.g. a read-eval-print loop)
