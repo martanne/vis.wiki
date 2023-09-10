@@ -27,6 +27,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-backup](https://github.com/roguh/vis-backup) - make backups of current files before saving
  * [vis-bundle](https://repo.or.cz/vis-bundle.git) - install (and periodically update) vis plugins from Git repos
  * [vis-bytepos](https://github.com/seifferth/vis-bytepos) - display the cursor's byte offset when pressing `gi`
+ * [vis-colorizer](https://github.com/thimc/vis-colorizer) - highlight hex colors inline
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
  * [vis-complete-line](https://repo.or.cz/vis-complete-line.git) - `<C-e>`, `<C-y>`, and `<C-x><C-l>`, like in vim
  * [vis-copypasta](https://github.com/roguh/vis-copypasta) - `C-c` and `C-v` to copy and paste with `Ctrl-C` and `Ctrl-v`
