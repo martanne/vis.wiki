@@ -39,6 +39,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-exchange](https://repo.or.cz/vis-exchange.git) - operator for swapping a pair of ranges
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
  * [vis-filetype-settings](https://github.com/jocap/vis-filetype-settings) - set options automatically depending on filetype
+ * [vis-format](https://github.com/milhnl/vis-format) - format file or range using external tool
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
  * [vis-fzf-open](https://git.sr.ht/~mcepl/vis-fzf-open) - open files with fzf
  * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
