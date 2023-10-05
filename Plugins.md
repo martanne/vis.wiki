@@ -46,11 +46,12 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-gpg](https://github.com/rnpnr/vis-gpg) - edit [GPG](https://gnupg.org/) files seamlessly and in place.
  * [vis-ins-completion](https://github.com/jpaulogg/vis-ins-completion) - basic vim-like insert mode completion.
  * [vis-highlight](https://github.com/erf/vis-highlight) - highlight multiple Lua patterns with optional style
- * [vis-jump](https://gitlab.com/mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
+ * [vis-jump](https://git.sr.ht/~mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
  * [vis-lint](https://github.com/rnpnr/vis-lint) - lint or fix the current file and display the output in the message window.
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
- * [vis-open_rej](https://gitlab.com/mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
+ * [vis-open-file-under-cursor](https://git.sr.ht/~mcepl/vis-open-file-under-cursor) - open file at primary cursor location
+ * [vis-open_rej](https://git.sr.ht/~mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
  * [vis-options-backport](https://github.com/milhnl/vis-options-backport) - make vis options available in lua for vis <=0.8
  * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
