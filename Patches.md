@@ -15,3 +15,4 @@ A list of community-provided patches.
     This allows [vis-lspc](https://gitlab.com/muhq/vis-lspc) to subliminally notify about available diagnostics without interfering with highlighted text.
     ![Screenshot of vis-lspc presenting diagnostics and colored line numbers](https://github.com/martanne/vis/assets/1218430/f32a18d4-2c7a-49e8-914d-87afbf294276)
 
+* [add bell notification (beep)](https://github.com/martanne/vis/pull/945) The bell is sounded when there is nothing to undo/redo.
