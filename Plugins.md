@@ -25,6 +25,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
 
  * [vis-backspace](https://github.com/milhnl/vis-backspace) - remove backspaces with alignment to tabwidth, like vim's softtabstop
  * [vis-backup](https://github.com/roguh/vis-backup) - make backups of current files before saving
+ * [vis-build](https://gitlab.com/muhq/vis-build) - asynchronously run (build) commands
  * [vis-bytepos](https://github.com/seifferth/vis-bytepos) - display the cursor's byte offset when pressing `gi`
  * [vis-colorizer](https://github.com/thimc/vis-colorizer) - highlight hex colors inline
  * [vis-commentary](https://github.com/lutobler/vis-commentary) - automatic block comments for most languages
