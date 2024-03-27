@@ -11,7 +11,7 @@ A list of community-provided patches.
     ```
 * [operator to add cursors on each line of a textobject/motion](https://repo.or.cz/vis/gkirilov.git/patch/patch-lastcol-multisel-operator)  
     It's mapped to `<C-v>` by default, as, at least in some cases, it resembles visual block mode in vim.
-* [Allow lua to style the line numbers](https://github.com/fischerling/vis/commit/f0eb3774a2630d3ad0d51b2563e316bdadfb8b0e.diff)  
+* [Allow lua to style the line numbers](https://github.com/fischerling/vis/commit/2d37b375eea7baf0ad27e8fead755924d75eb561.diff)  
     This allows [vis-lspc](https://gitlab.com/muhq/vis-lspc) to subliminally notify about available diagnostics without interfering with highlighted text.
     ![Screenshot of vis-lspc presenting diagnostics and colored line numbers](https://github.com/martanne/vis/assets/1218430/f32a18d4-2c7a-49e8-914d-87afbf294276)
 
