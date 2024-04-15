@@ -16,3 +16,5 @@ A list of community-provided patches.
     ![Screenshot of vis-lspc presenting diagnostics and colored line numbers](https://github.com/martanne/vis/assets/1218430/f32a18d4-2c7a-49e8-914d-87afbf294276)
 
 * [add bell notification (beep)](https://github.com/martanne/vis/pull/945) The bell is sounded when there is nothing to undo/redo.
+* [experimental mouse support](https://github.com/dther/vis/compare/4d97ccc...dther:vis:mouse-patch-v0.diff)  
+   Basic mouse support. Click anywhere to move the cursor, drag to begin visual selection, and scroll with the mouse wheel. See [`README.mouse.md`](https://github.com/dther/vis/blob/mouse-patch-v0/README.mouse.md) for usage, implementation details as well as notes on extension and points of improvement. [Asciinema demo.](https://asciinema.org/a/654200)
