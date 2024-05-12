@@ -34,6 +34,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-cscope](https://git.sr.ht/~emg/vis-cscope) - cscope support similar to vim's
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
  * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
+ * [vis-dvorak](https://git.disroot.org/oink/vis-dvorak) - Remaps existing keybindings involving `hjkldtnHJKLDTN` to keys more logically fit for the Dvorak keyboard layout.
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-eval](https://github.com/seifferth/vis-eval) - evaluate markdown code blocks without leaving the text editor
  * [vis-exchange](https://repo.or.cz/vis-exchange.git) - operator for swapping a pair of ranges
@@ -76,7 +77,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-ultisnips](https://github.com/machinedgod/vis-ultisnips) - snippet plugin. Supports both SnipMate and UltiSnips, however has limited support for latter.
  * [vis-tasks](https://github.com/mpolitzer/vis-tasks) - a simple todo list manager
  * [vis-yank-highlight](https://git.cepl.eu/cgit/vis/vis-yank-highlight/) - Make the yanked region apparent!
- * [vis-dvorak](https://git.disroot.org/oink/vis-dvorak) - Remaps existing keybindings involving `hjkldtnHJKLDTN` to keys more logically fit for the Dvorak keyboard layout.
 
 If you have written an extension for vis, you can share it on the list above.
 
