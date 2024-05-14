@@ -65,6 +65,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
  * [vis-shebang](https://github.com/e-zk/vis-shebang) - set syntax based on file [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix))
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
+ * [vis-smart-numbers](https://git.disroot.org/oink/vis-smart-numbers) - Set relitive line numbers in normal mode, and regular line numbers in insert mode.
  * [vis-sneak](https://github.com/erf/vis-sneak) - jump to a location specified by two characters 
  * [vis-spellcheck](https://gitlab.com/muhq/vis-spellcheck) - syntax aware spellchecking
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
