@@ -51,6 +51,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-highlight](https://github.com/erf/vis-highlight) - highlight multiple Lua patterns with optional style
  * [vis-jump](https://git.cepl.eu/cgit/vis/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
  * [vis-lint](https://github.com/rnpnr/vis-lint) - lint or fix the current file and display the output in the message window.
+ * [vis-lockfiles](https://gitlab.com/muhq/vis-lockfiles) - detect concurrent edits using lock files
  * [vis-lspc](https://gitlab.com/muhq/vis-lspc) - language server protocol client
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
