@@ -117,6 +117,10 @@ A list of community provided color themes. Feel free to reference your own!
  * [base16-woodland](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-woodland.lua), [screenshot](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-woodland.png)
 * [peaksea](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/peaksea.lua), [screenshot_dark](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-dark.jpg), [screenshot light](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-light.jpg)
 * [dawnfox](https://git.disroot.org/oink/minimal-but-usable/raw/branch/main/vis/themes/dawnfox.lua), [screenshot](https://github.com/martanne/vis/assets/75701545/78d411a1-4871-4f1a-b8f2-ed6dcdbdded6)
+* [catppuccin-latte](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/themes/catppuccin-latte.lua), [screenshot](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/screenshots/latte.png)
+* [catppuccin-frappe](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/themes/catppuccin-frappe.lua), [screenshot](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/screenshots/frappe.png)
+* [catppuccin-macchiato](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/themes/catppuccin-macchiato.lua), [screenshot](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/screenshots/macchiato.png)
+* [catppuccin-mocha](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/themes/catppuccin-mocha.lua), [screenshot](https://raw.githubusercontent.com/demtoni/vis-catppuccin/main/screenshots/mocha.png)
 
 ## vis-plugins
 
