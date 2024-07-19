@@ -31,7 +31,7 @@ A list of community provided color themes. Feel free to reference your own!
 
  * [acme](https://raw.githubusercontent.com/timoha/vis-acme/master/acme.lua), [screenshot](https://raw.githubusercontent.com/timoha/vis-acme/master/screenshot.png)
  * [citron](https://raw.githubusercontent.com/kiwec/vis-citron/master/citron.lua), [screenshot](https://raw.githubusercontent.com/kiwec/vis-citron/master/screenshot.png)
- * [papercolor](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor.lua), [screenshot](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor_vis_vim_side_by_side.png)
+ * [papercolor](https://git.cepl.eu/cgit/vis/papercolor/plain/papercolor.lua), [screenshot](https://raw.githubusercontent.com/jceb/dotfiles/master/config/vis/themes/papercolor_vis_vim_side_by_side.png)
  * [seti](https://raw.githubusercontent.com/erf/vis-seti/master/seti.lua), [screenshot](https://raw.githubusercontent.com/erf/vis-seti/master/screenshot.png)
  * [minimal-light](https://raw.githubusercontent.com/erf/vis-minimal-theme/main/minimal-light.lua), [screenshot](https://user-images.githubusercontent.com/1562523/204408762-f9be19a1-9024-43aa-9429-d9472dee4ec2.png)
  * [minimal-dark](https://raw.githubusercontent.com/erf/vis-minimal-theme/main/minimal-dark.lua), [screenshot](https://user-images.githubusercontent.com/1562523/204408770-20a82cd6-0540-48b5-9f17-bf3c0b24fb3f.png)
