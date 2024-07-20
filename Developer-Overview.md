@@ -23,15 +23,12 @@ uses stricter compiler flags and enables debugging.
 To make sure your modifications do not break existing functionality, you should
 run the test suite by executing `make test`.
 
-The test suite is currently located in a [separate repository](https://github.com/martanne/vis-test)
-included as a git submodule.
-
 Testing infrastructure for the
-[low level core data structures](https://github.com/martanne/vis-test/tree/master/core),
-[vim compatibility](https://github.com/martanne/vis-test/tree/master/vim),
-[sam compatibility](https://github.com/martanne/vis-test/tree/master/sam),
-[vis specific features](https://github.com/martanne/vis-test/tree/master/vis)
-and the [Lua API](https://github.com/martanne/vis-test/tree/master/lua)
+[low level core data structures](https://github.com/martanne/vis/tree/master/test/core),
+[vim compatibility](https://github.com/martanne/vis/tree/master/test/vim),
+[sam compatibility](https://github.com/martanne/vis/tree/master/test/sam),
+[vis specific features](https://github.com/martanne/vis/tree/master/test/vis)
+and the [Lua API](https://github.com/martanne/vis/tree/master/test/lua)
 is in place, but [code coverage](https://codecov.io/gh/martanne/vis)
 should be improved further.
 
