@@ -69,7 +69,7 @@ Use tabs for indentation, spaces for alignment. Avoid overly long lines
 
 ## Source Tree Layout
 
-A quick overview over the code structure to get you started:
+A quick overview of the code structure to get you started:
 
  File(s)             | Description
  ------------------- | -----------------------------------------------------
