@@ -6,7 +6,7 @@ See the presentation [Configuring Vis with Fennel](https://conf.fennel-lang.org/
 
 ## How can I spellcheck the current file?
 
-`:!aspell -t -c $vis_filepath`
+A solution without using any plugins could be something in the style of `:!aspell -t -c $vis_filepath` (modify [aspell(1)](https://manpages.org/aspell) options to work with the spellchecker of your choice). More polished solution is to use [`vis-spellcheck`](https://git.muhq.space/vis-spellcheck/about/) vis plugin.
 
 ## How do I open the current file in a repl?
 
@@ -33,6 +33,8 @@ Using command mode, pipe selected text into [fold](https://unix.stackexchange.co
 `:|fold -w 80 -s`
 
 `:|wrap -w 80`
+
+There is [`vis-par`](https://git.sr.ht/~mcepl/vis-par) plugin, but it is in a very rudimentary state yet (although, it is already quite useful for day-to-day use).
 
 ## Integrate with external window manager
 
