@@ -56,8 +56,9 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-modelines](https://github.com/lutobler/vis-modelines) - basic support for Vim modelines
  * [vis-motsel](https://repo.or.cz/vis-motsel.git) - create selections from motions
  * [vis-open-file-under-cursor](https://git.sr.ht/~mcepl/vis-open-file-under-cursor) - open file at primary cursor location
- * [vis-open_rej](https://git.sr.ht/~mcepl/vis-open_rej) - open the .rej file if present for the currently opened file.
+ * [vis-open_rej](https://git.sr.ht/~mcepl/vis-open_rej) - open the .rej file if present for the currently opened file
  * [vis-options-backport](https://github.com/milhnl/vis-options-backport) - make vis options available in lua for vis <=0.8
+ * [vis-orgmode](https://git.sr.ht/~mcepl/vis-orgmode) - tools helping working with org-mode documents
  * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
  * [vis-par](https://git.sr.ht/~mcepl/vis-par) ­- Experimental reformatter of paragraphs for vis(1)
