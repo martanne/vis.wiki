@@ -34,7 +34,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-cscope](https://git.sr.ht/~emg/vis-cscope) - cscope support similar to vim's
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
  * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
- * [vis-dvorak](https://git.disroot.org/oink/vis-dvorak) - Remaps existing keybindings involving `hjkldtnHJKLDTN` to keys more logically fit for the Dvorak keyboard layout.
+ * [vis-dvorak](https://git.disroot.org/oink/vis-dvorak) - Remaps existing keybindings of vi-related keys to fit the Dvorak keyboard layout
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-eval](https://github.com/seifferth/vis-eval) - evaluate markdown code blocks without leaving the text editor
  * [vis-exchange](https://repo.or.cz/vis-exchange.git) - operator for swapping a pair of ranges
@@ -49,7 +49,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-ins-completion](https://github.com/jpaulogg/vis-ins-completion) - basic vim-like insert mode completion.
  * [vis-inotify](https://gitlab.com/muhq/vis-inotify) - watch files using inotifywait
  * [vis-highlight](https://github.com/erf/vis-highlight) - highlight multiple Lua patterns with optional style
- * [vis-jump](https://git.sr.ht/~mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required), like in the vim’s netrw.
+ * [vis-jump](https://git.sr.ht/~mcepl/vis-jump) - `gx` jump to the external link (with custom processor, if required)
  * [vis-lint](https://github.com/rnpnr/vis-lint) - lint or fix the current file and display the output in the message window.
  * [vis-lockfiles](https://gitlab.com/muhq/vis-lockfiles) - detect concurrent edits using lock files
  * [vis-lspc](https://gitlab.com/muhq/vis-lspc) - language server protocol client
@@ -58,7 +58,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-open-file-under-cursor](https://git.sr.ht/~mcepl/vis-open-file-under-cursor) - open file at primary cursor location
  * [vis-open_rej](https://git.sr.ht/~mcepl/vis-open_rej) - open the .rej file if present for the currently opened file
  * [vis-options-backport](https://github.com/milhnl/vis-options-backport) - make vis options available in lua for vis <=0.8
- * [vis-orgmode](https://git.sr.ht/~mcepl/vis-orgmode) - tools helping working with [org-mode](https://orgmode.org/manual/) documents
+ * [vis-orgmode](https://git.sr.ht/~mcepl/vis-orgmode) - tools helping work with [org-mode](https://orgmode.org/manual/) documents
  * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
  * [vis-par](https://git.sr.ht/~mcepl/vis-par) ­- Experimental reformatter of paragraphs for vis(1)
