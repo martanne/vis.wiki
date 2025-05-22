@@ -43,6 +43,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-format](https://github.com/milhnl/vis-format) - format file or range using external tool
  * [vis-fzf-mru](https://github.com/peaceant/vis-fzf-mru) - open recently used files with fzf
  * [vis-fzf-open](https://git.sr.ht/~mcepl/vis-fzf-open/) - open files with fzf
+ * [vis-fugitive](https://git.sr.ht/~mcepl/vis-fugitive) - vis bindings for git commands (the name is a bit aspirational)
  * [vis-go](https://gitlab.com/timoha/vis-go) - [Go](https://golang.org) development plugin
  * [vis-goto-file](https://repo.or.cz/vis-goto-file.git) - `gf` and `<C-w>f`, similar to vim's
  * [vis-gpg](https://github.com/rnpnr/vis-gpg) - edit [GPG](https://gnupg.org/) files seamlessly and in place.
