@@ -1,6 +1,6 @@
 ## How can I use fennel to configure vis?
 
-See the [vis cookbook](https://github.com/bakpakin/Fennel/wiki/vis) on the fennel wiki.
+See the [vis cookbook](https://dev.fennel-lang.org/wiki/CookbookVis) on the fennel wiki.
 
 See the presentation [Configuring Vis with Fennel](https://conf.fennel-lang.org/2021) from FennelConf 2021.
 
