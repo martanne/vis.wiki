@@ -62,7 +62,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-orgmode](https://git.sr.ht/~mcepl/vis-orgmode) - tools helping work with [org-mode](https://orgmode.org/manual/) documents
  * [vis-outdated](https://github.com/erf/vis-outdated) - keep up-to-date with a list of git repos
  * [vis-pairs](https://repo.or.cz/vis-pairs.git) - textobjects and motions for delimited blocks
- * [vis-par](https://git.sr.ht/~mcepl/vis-par) ­- Experimental reformatter of paragraphs for vis(1)
+ * [vis-par](https://git.sr.ht/~mcepl/vis-par) ­- Reformatting paragraphs in vis(1) (uses par(1) for the real work)
  * [vis-parkour](https://repo.or.cz/vis-parkour.git) - structured editing for Lisps
  * [vis-plug](https://github.com/erf/vis-plug) - a minimal plugin (and theme) manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
