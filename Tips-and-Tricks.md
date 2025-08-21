@@ -28,11 +28,13 @@ Javascript:
 
 ## How do I wrap lines to 80 characters wide?
 
-Using command mode, pipe selected text into [fold](https://unix.stackexchange.com/questions/25173/how-can-i-wrap-text-at-a-certain-column-size) or [wrap](https://linux.die.net/man/1/wrap):
+Using command mode, pipe selected text into [fold](https://unix.stackexchange.com/questions/25173/how-can-i-wrap-text-at-a-certain-column-size), [wrap](https://linux.die.net/man/1/wrap) or [fmt](https://linux.die.net/man/1/fmt):
 
 `:|fold -w 80 -s`
 
 `:|wrap -w 80`
+
+`:|fmt -w 80`
 
 There is [`vis-par`](https://git.sr.ht/~mcepl/vis-par) plugin, but it is in a very rudimentary state yet (although, it is already quite useful for day-to-day use).
 
