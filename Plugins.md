@@ -34,6 +34,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-cscope](https://git.sr.ht/~emg/vis-cscope) - cscope support similar to vim's
  * [vis-ctags](https://github.com/kupospelov/vis-ctags) - add basic ctags support
  * [vis-cursors](https://github.com/erf/vis-cursors) - remember last cursor position per file
+ * [vis-dict](https://git.sr.ht/~mcepl/vis-dict) -  dictd(8) client for vis
  * [vis-dvorak](https://git.disroot.org/oink/vis-dvorak) - Remaps existing keybindings of vi-related keys to fit the Dvorak keyboard layout
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
  * [vis-eval](https://github.com/seifferth/vis-eval) - evaluate markdown code blocks without leaving the text editor
