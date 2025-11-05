@@ -1,8 +1,8 @@
 # Configuration
 
-Vis uses lua for its configuration, specifically a file called visrc.lua which must reside in its package.path directory or you can set VIS_PATH to point to your configuration directory.
+Vis uses lua for its configuration, specifically a file called `visrc.lua` which must reside in its package.path directory or you can set `VIS_PATH` to point to your configuration directory.
 
-The file in question usually is $VIS_PATH/visrc.lua or $HOME/.config/vis/visrc.lua
+The file in question usually is `$VIS_PATH/visrc.lua` or `$HOME/.config/vis/visrc.lua`
 
 If you are unsure where it is located launch vis and run
 
@@ -10,9 +10,9 @@ If you are unsure where it is located launch vis and run
 :help Lua paths
 ```
 
-A default visrc.lua is offered in your vis installation directory, copy it to your $HOME
+A default `visrc.lua` is offered in your vis installation directory, copy it to your `$HOME`
 
-this should be either /usr/local/share/vis or /usr/share/vis (or wherever you found it in :help)
+this should be either `/usr/local/share/vis` or `/usr/share/vis` (or wherever you found it in :help)
 
 ```
 mkdir ~/.config/vis
