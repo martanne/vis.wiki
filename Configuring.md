@@ -38,4 +38,4 @@ end)
 
 For further information see the [lua api](https://martanne.github.io/vis/doc/)
 
-It is recommended that you install and add [vis-plugins](https://github.com/erf/vis-plugins) to your visrc.lua, See [Plugins](Plugins).
+It is recommended that you install and add [vis-plug](https://github.com/erf/vis-plug) to your visrc.lua, See [Plugins](Plugins).
