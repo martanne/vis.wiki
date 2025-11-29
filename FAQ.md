@@ -244,7 +244,7 @@ instead use
 
     :map! insert ( <C-v>u0028)<Left>
 
-See `:help` for a list of usable symbolic keys as well as editor pseudo keys.
+See `:help Key binding actions` for a list of usable symbolic keys and `:help Symbolic keys` for a list of editor pseudo keys.
 You might also be interested in [keyboard layout specific mappings](https://martanne.github.io/vis/man/vis.1.html#Keyboard_Layout_Specific_Mappings).
 
 ## `<M-${key}>` is inserted whenever I press `<Escape>` and `${key}` in short succession?
