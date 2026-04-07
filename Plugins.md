@@ -23,6 +23,7 @@ A few standard plugins [are included in the main repository](https://github.com/
 
 Below is a list of externally developed plugins, the quality of which may vary:
 
+ * [vis-autoclose](https://codeberg.org/luxanna/vis-autoclose) - automatically close/remove brackets
  * [vis-backspace](https://github.com/milhnl/vis-backspace) - remove backspaces with alignment to tabwidth, like vim's softtabstop
  * [vis-backup](https://github.com/roguh/vis-backup) - make backups of current files before saving
  * [vis-build](https://gitlab.com/muhq/vis-build) - asynchronously run (build) commands
