@@ -38,6 +38,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-dict](https://git.sr.ht/~mcepl/vis-dict) -  dictd(8) client for vis
  * [vis-dvorak](https://git.disroot.org/oink/vis-dvorak) - Remaps existing keybindings of vi-related keys to fit the Dvorak keyboard layout
  * [vis-editorconfig](https://github.com/vktec/vis-editorconfig) - automatically parse and apply `.editorconfig` files
+ * [vis-editorconfig-options](https://github.com/milhnl/vis-editorconfig-options) - .editorconfig support without external dependencies
  * [vis-eval](https://github.com/seifferth/vis-eval) - evaluate markdown code blocks without leaving the text editor
  * [vis-exchange](https://repo.or.cz/vis-exchange.git) - operator for swapping a pair of ranges
  * [vis-fenced-insert](https://repo.or.cz/vis-fenced-insert.git) - insert mode as that of traditional vi
