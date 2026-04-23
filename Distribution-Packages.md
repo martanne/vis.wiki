@@ -7,6 +7,7 @@ However, vis is also included in some distributions and package management syste
  * [Arch Linux](http://www.archlinux.org/packages/?q=vis) ([@eworm-de](https://github.com/eworm-de)), [AUR git package](https://aur.archlinux.org/packages/vis-git/) ([@eworm](https://aur.archlinux.org/account/eworm))
  * [Debian](https://packages.debian.org/search?keywords=vis&searchon=names&exact=1&suite=all&section=main) ([@paride](https://github.com/paride))
  * [Fedora](https://src.fedoraproject.org/rpms/vis) ([@sham1](https://github.com/sham1))
+ * [FreeBSD](https://www.freshports.org/editors/vis) ([@dtxdf](https://github.com/dtxdf))
  * [Gentoo](https://packages.gentoo.org/packages/app-editors/vis) ([@lanodan](https://github.com/lanodan))
  * [Guix](https://guix.gnu.org/packages/vis-0.7/) 
  * [macOS via Homebrew](http://formulae.brew.sh/formula/vis) ([@DomT4](https://github.com/DomT4), [@esdf](https://github.com/esdf))
