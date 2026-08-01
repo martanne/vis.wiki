@@ -76,3 +76,47 @@ vis:command_register('tsp', function(argv)
 end, "Open file in a new dvtm(1) window")
 ```
 
+## Using and Piping to awk
+
+Unlike tools like tr and sed which transform text and leave it as is, awk does not do that. Here is an example
+
+```
+; echo this | tr -s '[:lower:]' '[:upper:]' | wc
+      1       1       5
+; echo this | sed 's/this/that/' | wc
+      1       1       5
+
+; echo -n this | tr -s '[:lower:]' '[:upper:]' | wc
+      0       1       4
+; echo -n this | sed 's/this/that/' | wc
+      0       1       4
+```
+
+But awk does not work this way, awk reads a chunk of text until it finds the record separator (RS), and it throws away the separator itself, you don't know if there is an RS, which means doing transformations might not seem possible.
+
+```
+; echo this | awk 'BEGIN {ORS=""} {print $0}' | wc
+      0       1       4
+; echo -n this | awk 'BEGIN {ORS=""} {print $0}' | wc
+      0       1       4
+```
+
+As you can see, because RS gets read and chucked, and awk is not capable of indicating if there is an RS before EOF, gawk is the only one that keeps RS by saving it in the RT (record terminator) variable.
+
+```
+; echo -n this | gawk 'BEGIN {ORS=""} {print $0 RT}' | wc
+      0       1       4
+; echo this | gawk 'BEGIN {ORS=""} {print $0 RT}' | wc
+      1       1       5
+```
+
+A semi portable version can exist, on most awks, if RS is multiple characters, it is defined as a regex, which means all you need to do is define a regex that is an impossibility, everything gets read and nothing gets chucked away.
+
+```
+; echo -n this | awk 'BEGIN {RS="^$";ORS=""} {print $0}' | wc
+      0       1       4
+; echo this | awk 'BEGIN {RS="^$";ORS=""} {print $0}' | wc
+      1       1       5
+```
+
+This is by far the most portable solution, be aware that posix leaves RS having multiple characters as unspecified, but most awks do this.
