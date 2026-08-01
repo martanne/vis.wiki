@@ -92,7 +92,7 @@ Unlike tools like tr and sed which transform text and leave it as is, awk does n
       0       1       4
 ```
 
-But awk does not work this way, awk reads a chunk of text until it finds the record separator (RS), and it throws away the separator itself, you don't know if there is an RS, which means doing transformations might not seem possible.
+awk does not work this way, awk reads a chunk of text until it finds the record separator (RS), and it throws away the separator itself, you don't know if there is an RS, which means doing transformations is trickier
 
 ```
 ; echo this | awk 'BEGIN {ORS=""} {print $0}' | wc
@@ -101,7 +101,7 @@ But awk does not work this way, awk reads a chunk of text until it finds the rec
       0       1       4
 ```
 
-As you can see, because RS gets read and chucked, and awk is not capable of indicating if there is an RS before EOF, gawk is the only one that keeps RS by saving it in the RT (record terminator) variable.
+As you can see, because RS gets read and chucked, portable awk is not capable of indicating if there is an RS before EOF, gawk is the only one that keeps RS by saving it in the RT (record terminator) variable.
 
 ```
 ; echo -n this | gawk 'BEGIN {ORS=""} {print $0 RT}' | wc
@@ -110,13 +110,16 @@ As you can see, because RS gets read and chucked, and awk is not capable of indi
       1       1       5
 ```
 
-A semi portable version can exist, on most awks, if RS is multiple characters, it is defined as a regex, which means all you need to do is define a regex that is an impossibility, everything gets read and nothing gets chucked away.
+A semi portable version can exist, on most awks, if RS is multiple characters, it is defined as a regex, which means all you need to do is define a regex that is an impossibility, everything gets read and nothing gets chucked away. be aware that posix leaves RS having multiple characters as unspecified, but most awks have this feature.
 
 ```
-; echo -n this | awk 'BEGIN {RS="^$";ORS=""} {print $0}' | wc
-      0       1       4
-; echo this | awk 'BEGIN {RS="^$";ORS=""} {print $0}' | wc
-      1       1       5
+ | awk 'BEGIN {RS="^$";ORS=""} {print $0}'
 ```
 
-This is by far the most portable solution, be aware that posix leaves RS having multiple characters as unspecified, but most awks do this.
+Another solution you could do is modify the input itself and always append a newline
+
+```
+ | cat - <(echo) | awk 'function ACTION(s){print s} last {ACTION(last ORS)} {last=$0} END{ ACTION(last) }'
+```
+
+This is by far the most portable solution, but it requires doing ACTION() twice
