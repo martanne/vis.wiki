@@ -119,7 +119,5 @@ A semi portable version can exist, on most awks, if RS is multiple characters, i
 Another solution you could do is modify the input itself and always append a newline
 
 ```
- | cat - <(echo) | awk 'function ACTION(s){print s} last {ACTION(last ORS)} {last=$0} END{ ACTION(last) }'
+ | cat - <(echo) | awk 'NR>1 {print ""} {printf("%s",$0)}'
 ```
-
-This is by far the most portable solution, but it requires doing ACTION() twice
