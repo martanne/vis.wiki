@@ -70,7 +70,6 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-plug](https://github.com/erf/vis-plug) - a minimal plugin (and theme) manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
  * [vis-session](https://codefloe.com/mcepl/vis-session/) - saves and restores some session variables on exit/restart of vis
- * [vis-tabulator](https://codeberg.org/luxanna/vis-tabulator) - add/remove tabulators at the beginning of each line in the selection
  * [vis-shebang](https://github.com/e-zk/vis-shebang) - set syntax based on file [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix))
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-smart-numbers](https://git.disroot.org/oink/vis-smart-numbers) - Set relative line numbers in normal mode, and regular line numbers in insert mode.
@@ -79,6 +78,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
  * [vis-tables](https://www.thyssentishman.com/git/ptt/log.html) - an editor agnostic plain text table formatter with bindings for vis
+ * [vis-tabulator](https://codeberg.org/luxanna/vis-tabulator) - add/remove tabulators at the beginning of each line in the selection
  * [vis-todo](https://github.com/seifferth/vis-todo) - jump to next occurrence of 'TODO' when pressing `gt`
  * [vis-title](https://github.com/erf/vis-title) - set terminal title to current file
  * [vis-tmux-repl](https://github.com/maciejjan/vis-tmux-repl) - send text from vis to another tmux pane (e.g. a read-eval-print loop)
