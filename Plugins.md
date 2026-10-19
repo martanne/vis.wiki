@@ -70,6 +70,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-plug](https://github.com/erf/vis-plug) - a minimal plugin (and theme) manager for vis
  * [vis-quickfix](https://repo.or.cz/vis-quickfix.git) - most of vim's QuickFix commands
  * [vis-session](https://codefloe.com/mcepl/vis-session/) - saves and restores some session variables on exit/restart of vis
+ * [vis-tabulator](https://codeberg.org/luxanna/vis-tabulator) - add/remove tabulators at the beginning of each line in the selection
  * [vis-shebang](https://github.com/e-zk/vis-shebang) - set syntax based on file [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix))
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-smart-numbers](https://git.disroot.org/oink/vis-smart-numbers) - Set relative line numbers in normal mode, and regular line numbers in insert mode.
