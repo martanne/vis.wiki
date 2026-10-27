@@ -117,7 +117,8 @@ A list of community provided color themes. Feel free to reference your own!
  * [base16-woodland](https://raw.githubusercontent.com/pshevtsov/base16-vis/master/themes/base16-woodland.lua):<br><a href="https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-woodland.png"><img src="https://raw.githubusercontent.com/pshevtsov/base16-vis/master/images/base16-woodland.png" alt="screenshot" width=400px></a>
 * [peaksea](https://gitlab.com/SZanko/vis-peaksea/-/raw/master/peaksea.lua):<br><a href="https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-dark.jpg"><img src="https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-dark.jpg" alt="screenshot" width=400px></a>:<br><a href="https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-light.jpg"><img src="https://gitlab.com/SZanko/vis-peaksea/-/raw/master/img/peaksea-light.jpg" alt="screenshot" width=400px></a>
 * [dawnfox](https://git.disroot.org/oink/minimal-but-usable/raw/branch/main/vis/themes/dawnfox.lua):<br><a href="https://github.com/martanne/vis/assets/75701545/78d411a1-4871-4f1a-b8f2-ed6dcdbdded6"><img src="https://github.com/martanne/vis/assets/75701545/78d411a1-4871-4f1a-b8f2-ed6dcdbdded6" alt="screenshot" width=400px></a>
-- [TokyoNight](https://raw.githubusercontent.com/featbtwfeat/TokyoNight-vis/refs/heads/main/screenshot.png)(https://raw.githubusercontent.com/featbtwfeat/TokyoNight-vis/refs/heads/main/tokyo.lua)
+[![TokyoNight](https://raw.githubusercontent.com/featbtwfeat/TokyoNight-vis/refs/heads/main/screenshot.png)](https://raw.githubusercontent.com/featbtwfeat/TokyoNight-vis/refs/heads/main/tokyo.lua)
+
 
 ## vis-plugins
 
