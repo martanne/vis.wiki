@@ -74,6 +74,7 @@ Below is a list of externally developed plugins, the quality of which may vary:
  * [vis-smart-backspace](https://github.com/ingolemo/vis-smart-backspace) - delete spaces at start of lines, like vim's softtabstop
  * [vis-smart-numbers](https://git.disroot.org/oink/vis-smart-numbers) - Set relative line numbers in normal mode, and regular line numbers in insert mode.
  * [vis-sneak](https://github.com/erf/vis-sneak) - jump to a location specified by two characters 
+ * [vis-snippets](https://codefloe.com/mcepl/vis-snippets) - expand VS Code-like JSON snippets 
  * [vis-spellcheck](https://gitlab.com/muhq/vis-spellcheck) - syntax aware spellchecking
  * [vis-super-shellout](https://github.com/seifferth/vis-super-shellout) - an alternative way to insert output from arbitrary shell commands
  * [vis-surround](https://repo.or.cz/vis-surround.git) - operators for adding/changing/deleting block delimiters
